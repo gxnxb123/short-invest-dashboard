@@ -243,12 +243,46 @@
         "run_identity": 190,
         "source_digest": "sha256:5745e7b8dfd0692ca2036c4530a12794b4f76fe9c3c47aa041046880337fe48a"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-02",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-b3b1e5d6be0ae3535e4c3a6e",
+      "provenance": {
+        "run_identity": 208,
+        "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073"
+      }
     }
   ],
   "events": [],
   "first_actionable_observation": null,
   "first_retained_observation": "2026-10-22",
-  "generated_at": "2026-11-18T08:22:02.069422+01:00",
+  "generated_at": "2026-12-02T08:22:22.315695+01:00",
   "history_market_context": {
     "additional_sessions": [
       {
@@ -312,16 +346,16 @@
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "Fielmann Group AG             I"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "de",
     "symbol": "FIE.DE",
     "symbol_id": "id-64653a4649452e4445"
   },
   "latest_actionable_observation": null,
-  "latest_canonical_state": "BACKGROUND_MONITORING",
-  "latest_retained_observation": "2026-11-18",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-02",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -3812,7 +3846,7 @@
     "status": "AVAILABLE"
   },
   "multi_llm_reviews": [],
-  "observation_count": 7,
+  "observation_count": 8,
   "observations": [
     {
       "availability": {
@@ -5250,6 +5284,95 @@
         "state": "MARKET_WEAK"
       },
       "source_digest": "sha256:5745e7b8dfd0692ca2036c4530a12794b4f76fe9c3c47aa041046880337fe48a",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "FIE.DE",
+      "symbol_id": "id-64653a4649452e4445"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "qwen",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 43.8,
+            "price": 42.20000076293945,
+            "quote_timestamp": "2026-12-01T16:30:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-02",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "de",
+      "multi_llm": null,
+      "observation_id": "obs-b3b1e5d6be0ae3535e4c3a6e",
+      "observed_at": "2026-12-02T08:22:22.315695+01:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 208,
+      "score": null,
+      "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "FIE.DE",
       "symbol_id": "id-64653a4649452e4445"

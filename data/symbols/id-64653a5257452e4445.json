@@ -685,6 +685,40 @@
         "run_identity": 202,
         "source_digest": "sha256:0f6a48b48206912e07d6044b198cdd5a4deeed581423bcd4752dd836061a5662"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-02",
+      "ideal_high": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 57.87
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 57.48
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 57.42
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 59.93
+      },
+      "observation_id": "obs-4af612cb1dbb126e59b95db5",
+      "provenance": {
+        "run_identity": 208,
+        "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073"
+      }
     }
   ],
   "events": [
@@ -740,55 +774,22 @@
       "underlying_event_time": null
     }
   ],
-  "first_actionable_observation": null,
+  "first_actionable_observation": "2026-12-02",
   "first_retained_observation": "2026-08-26",
-  "generated_at": "2026-11-26T08:22:17.944678+01:00",
-  "history_market_context": {
-    "additional_sessions": [
-      {
-        "close": 56.7599983215332,
-        "high": 56.939998626708984,
-        "low": 56.29999923706055,
-        "open": 56.68000030517578,
-        "provenance": [
-          {
-            "class": "OUTCOME_RECORD_RETAINED",
-            "outcome_id": "signal:5334a0cff3b9d987ec0482ab7d87351beeb7aedb2b25c6070bed0760e037ce23:r2:baf991eeeb1669e8b7e4",
-            "price_authority": {
-              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
-              "effective_as_of": "2026-11-26",
-              "missing_reason": null,
-              "normalized_data_digest": "sha256:6db0113f14be3f22f2775ce30da7b08c741f9fd228a3c46e3c199016895cd642",
-              "observed_at": null,
-              "operation": "historical_daily_ohlc",
-              "provider": "YAHOO_FINANCE",
-              "raw_response_digest": null,
-              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
-              "schema_version": "short-invest-provider-observation-reference/1",
-              "success": true
-            },
-            "revision_identity": "002-MATURE_D2-baf991eeeb1669e8b7e4"
-          }
-        ],
-        "session_date": "2026-11-26"
-      }
-    ],
-    "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
-    "investment_semantic_input": false
-  },
+  "generated_at": "2026-12-02T08:22:22.315695+01:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "UI_FIELD_NOT_AUTHORITATIVE",
-      "value": null
+      "status": "KNOWN",
+      "value": "RWE AG                        I"
     },
     "market": "de",
     "symbol": "RWE.DE",
     "symbol_id": "id-64653a5257452e4445"
   },
-  "latest_actionable_observation": null,
-  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
-  "latest_retained_observation": "2026-11-26",
+  "latest_actionable_observation": "2026-12-02",
+  "latest_canonical_state": "OPEN_CONFIRMATION_LONG",
+  "latest_retained_observation": "2026-12-02",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -5443,6 +5444,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -5649,6 +5661,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -5788,6 +5811,17 @@
             "provider_last_session": "2026-10-27",
             "request_end_exclusive": "2026-10-28",
             "request_start": "2026-09-12",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -5953,6 +5987,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6062,6 +6107,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6157,6 +6213,17 @@
             "provider_last_session": "2026-11-12",
             "request_end_exclusive": "2026-11-13",
             "request_start": "2026-09-28",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -6258,6 +6325,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6353,6 +6431,17 @@
             "provider_last_session": "2026-11-12",
             "request_end_exclusive": "2026-11-13",
             "request_start": "2026-09-28",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -6454,6 +6543,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6549,6 +6649,17 @@
             "provider_last_session": "2026-11-12",
             "request_end_exclusive": "2026-11-13",
             "request_start": "2026-09-28",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -6723,6 +6834,17 @@
         "open": 59.47999954223633,
         "provenance": [
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-16T08:20:37.949925+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6776,6 +6898,17 @@
         "low": 58.84000015258789,
         "open": 59.29999923706055,
         "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-25T08:20:58.602833+01:00",
             "acquisition_status": "COMPLETE",
@@ -6841,6 +6974,17 @@
         "open": 57.79999923706055,
         "provenance": [
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-25T08:20:58.602833+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6872,6 +7016,17 @@
         "low": 57.060001373291016,
         "open": 57.68000030517578,
         "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-25T08:20:58.602833+01:00",
             "acquisition_status": "COMPLETE",
@@ -6905,6 +7060,17 @@
         "open": 56.68000030517578,
         "provenance": [
           {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-25T08:20:58.602833+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6936,6 +7102,17 @@
         "low": 55.18000030517578,
         "open": 55.959999084472656,
         "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-25T08:20:58.602833+01:00",
             "acquisition_status": "COMPLETE",
@@ -7002,6 +7179,90 @@
           }
         ],
         "session_date": "2026-11-25"
+      },
+      {
+        "close": 56.7599983215332,
+        "content_digest": "sha256:dfeb31dd508a566f97c6217c64dfa118239cf9e8eb5408ee8634ef3cb0f10393",
+        "high": 56.939998626708984,
+        "low": 56.29999923706055,
+        "open": 56.68000030517578,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-26"
+      },
+      {
+        "close": 57.2599983215332,
+        "content_digest": "sha256:cb7222e3ad1285c88103ddba71863f619ea367813ca4784a1c17b9699748cf4e",
+        "high": 57.619998931884766,
+        "low": 56.939998626708984,
+        "open": 57.02000045776367,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-27"
+      },
+      {
+        "close": 57.939998626708984,
+        "content_digest": "sha256:bc4d6bb59a5e86ce8039f1943e8ca68444dcc03b6fd8a22133e9e21a86f9adde",
+        "high": 58.29999923706055,
+        "low": 57.380001068115234,
+        "open": 57.400001525878906,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-30"
+      },
+      {
+        "close": 59.2400016784668,
+        "content_digest": "sha256:4caf36d63e1d553ba4c8cdad7792737d5d0cd032fceaf27f8ba55c99aa0c47ff",
+        "high": 59.47999954223633,
+        "low": 58.36000061035156,
+        "open": 58.47999954223633,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-02T08:22:22.315695+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 208,
+            "provenance_digest": "sha256:907030afceb5385a2fc58ea7f9e31978adcd85432e57f78af20f12003d6d3dcc",
+            "provider_last_session": "2026-12-01",
+            "request_end_exclusive": "2026-12-02",
+            "request_start": "2026-10-17",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-01"
       }
     ],
     "currency": "EUR",
@@ -7116,9 +7377,107 @@
         "qwen",
         "meta"
       ]
+    },
+    {
+      "active_provider_count": 5,
+      "active_provider_set": [
+        "xai",
+        "gemini",
+        "deepseek",
+        "qwen",
+        "meta"
+      ],
+      "consensus": {
+        "mean_confidence_among_selectors": 73.25,
+        "mean_rank_among_selectors": 1.25,
+        "provider_confidences": {
+          "deepseek": 68,
+          "gemini": 90,
+          "meta": 70,
+          "qwen": 65
+        },
+        "provider_ranks": {
+          "deepseek": 1,
+          "gemini": 1,
+          "meta": 1,
+          "qwen": 2
+        },
+        "short_invest_rank": 1,
+        "successful_provider_count": 4,
+        "symbol": "RWE.DE",
+        "vote_count": 4,
+        "vote_fraction": 1.0
+      },
+      "date": "2026-12-02",
+      "disagreement": [],
+      "observation_id": "obs-4af612cb1dbb126e59b95db5",
+      "packet_digest": "f7943c3a49b5f924b1dcfea6cbf9d9bf71b2249853f0559a8cf62b20e93ab7fd",
+      "providers": [
+        {
+          "display_name": "Grok",
+          "execution_status": "PROVIDER_AUTHORIZATION_FAILED",
+          "provider": "xai",
+          "rank": null,
+          "reason": null,
+          "risk": null,
+          "score": null,
+          "selected": false
+        },
+        {
+          "display_name": "Gemini",
+          "execution_status": "SUCCESS",
+          "provider": "gemini",
+          "rank": 1,
+          "reason": "RWE recently reported a 35% surge in 9M EBITDA and confirmed full-year earnings are tracking toward the upper end of its guidance range. Strong performance in energy trading and favorable wind conditions bolster short-term cash flow, while a 26.9% consensus upside potential from analysts reinforces technical long-side momentum.",
+          "risk": "Volatile energy trading margins and sensitivity to wholesale power price fluctuations during the peak winter heating season.",
+          "score": 90,
+          "selected": true
+        },
+        {
+          "display_name": "DeepSeek",
+          "execution_status": "SUCCESS",
+          "provider": "deepseek",
+          "rank": 1,
+          "reason": "A fresh Deutsche Bank Buy rating and €67 target, plus the move above the 200-day line, underpin relative strength. The TotalEnergies 5 GW Windbostel swap adds a tangible offshore-wind catalyst and cost-sharing scope. Price is pressing €59.6 resistance with short-term moving averages turning up, leaving room toward €60.6.",
+          "risk": "The offshore hub's final investment decisions are only from 2028, so near-term upside depends on momentum; a failed break at €59.6 or higher bond yields could quickly compress utility valuations.",
+          "score": 68,
+          "selected": true
+        },
+        {
+          "display_name": "Qwen",
+          "execution_status": "SUCCESS",
+          "provider": "qwen",
+          "rank": 2,
+          "reason": "Strong Q3 with adjusted EBITDA €4.6B (up from €3.4B), expects full-year earnings at upper end with 35% increase. Analyst targets €70.42-70.74 suggest 19-23% upside. Major catalysts include hydrogen power station contracts and €19.6B US investment plan.",
+          "risk": "Trading at €59.02 near 52-week high (€59.48) with technical sell signal since Nov 24; risk of profit-taking at resistance despite strong fundamentals.",
+          "score": 65,
+          "selected": true
+        },
+        {
+          "display_name": "Meta",
+          "execution_status": "SUCCESS",
+          "provider": "meta",
+          "rank": 1,
+          "reason": "Nine-month adjusted EBITDA EUR4.6bn up 35% with guidance to upper end, plus clustered Buys including Barclays to EUR73, Santander to EUR77.5 and Goldman to EUR74. Defensive utility suits choppy tape.",
+          "risk": "Heavy capex and negative free cash flow keep leverage sensitive; any cut to 2026 guidance or dividend would quickly reverse momentum.",
+          "score": 70,
+          "selected": true
+        }
+      ],
+      "review_date": "2026-12-02",
+      "review_run_identity": 208,
+      "reviewed_at": "2026-12-02T07:25:18.588153+00:00",
+      "source_path": "reports/llm-reviews/multi-llm-review-de-2026-12-02.json",
+      "successful_provider_count": 4,
+      "successful_provider_set": [
+        "gemini",
+        "deepseek",
+        "qwen",
+        "meta"
+      ]
     }
   ],
-  "observation_count": 20,
+  "observation_count": 21,
   "observations": [
     {
       "availability": {
@@ -10486,6 +10845,365 @@
       "source_schema_version": "production-snapshot-v2",
       "symbol": "RWE.DE",
       "symbol_id": "id-64653a5257452e4445"
+    },
+    {
+      "availability": {
+        "canonical_price": "AVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "AVAILABLE",
+        "rank": "AVAILABLE",
+        "risk": "AVAILABLE",
+        "score": "AVAILABLE"
+      },
+      "canonical_state": "OPEN_CONFIRMATION_LONG",
+      "company": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": "RWE AG                        I"
+      },
+      "constraint_codes": [
+        "CATALYST_NOT_ACTIONABLE",
+        "CATALYST_UNVERIFIED"
+      ],
+      "date": "2026-12-02",
+      "decision_reason": "EXECUTION_CONFIRMATION_REQUIRED",
+      "directional_basis": "TECHNICAL_LONG",
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {
+        "blockers": [],
+        "missing_fields": [
+          "current_price_authority"
+        ],
+        "state": "EXECUTION_EVIDENCE_PARTIAL",
+        "volume": {
+          "asof_authority": "STAGE_U_RUN_CUTOFF",
+          "contract_digest": "c2d49ed9c3b7db180559e2c5ea0e50bea923f6de308668dca9f676618f41d43a",
+          "contract_version": "execution-volume-confirmation-v2",
+          "method": "stage_u_volume / stage_u_reference_volume",
+          "numerator_volume": 1130541.0,
+          "observation_asof": "2026-12-02T08:19:08.120125+01:00",
+          "passed": true,
+          "reason": null,
+          "reference_volume": 661206.0,
+          "relative_volume": 1.7098166078347747,
+          "source": "Yahoo Stage U daily quote",
+          "status": "AVAILABLE",
+          "threshold": 1.5
+        }
+      },
+      "market": "de",
+      "multi_llm": {
+        "active_provider_count": 5,
+        "active_provider_set": [
+          "xai",
+          "gemini",
+          "deepseek",
+          "qwen",
+          "meta"
+        ],
+        "consensus": {
+          "mean_confidence_among_selectors": 73.25,
+          "mean_rank_among_selectors": 1.25,
+          "provider_confidences": {
+            "deepseek": 68,
+            "gemini": 90,
+            "meta": 70,
+            "qwen": 65
+          },
+          "provider_ranks": {
+            "deepseek": 1,
+            "gemini": 1,
+            "meta": 1,
+            "qwen": 2
+          },
+          "short_invest_rank": 1,
+          "successful_provider_count": 4,
+          "symbol": "RWE.DE",
+          "vote_count": 4,
+          "vote_fraction": 1.0
+        },
+        "disagreement": [],
+        "packet_digest": "f7943c3a49b5f924b1dcfea6cbf9d9bf71b2249853f0559a8cf62b20e93ab7fd",
+        "providers": [
+          {
+            "display_name": "Grok",
+            "execution_status": "PROVIDER_AUTHORIZATION_FAILED",
+            "provider": "xai",
+            "rank": null,
+            "reason": null,
+            "risk": null,
+            "score": null,
+            "selected": false
+          },
+          {
+            "display_name": "Gemini",
+            "execution_status": "SUCCESS",
+            "provider": "gemini",
+            "rank": 1,
+            "reason": "RWE recently reported a 35% surge in 9M EBITDA and confirmed full-year earnings are tracking toward the upper end of its guidance range. Strong performance in energy trading and favorable wind conditions bolster short-term cash flow, while a 26.9% consensus upside potential from analysts reinforces technical long-side momentum.",
+            "risk": "Volatile energy trading margins and sensitivity to wholesale power price fluctuations during the peak winter heating season.",
+            "score": 90,
+            "selected": true
+          },
+          {
+            "display_name": "DeepSeek",
+            "execution_status": "SUCCESS",
+            "provider": "deepseek",
+            "rank": 1,
+            "reason": "A fresh Deutsche Bank Buy rating and €67 target, plus the move above the 200-day line, underpin relative strength. The TotalEnergies 5 GW Windbostel swap adds a tangible offshore-wind catalyst and cost-sharing scope. Price is pressing €59.6 resistance with short-term moving averages turning up, leaving room toward €60.6.",
+            "risk": "The offshore hub's final investment decisions are only from 2028, so near-term upside depends on momentum; a failed break at €59.6 or higher bond yields could quickly compress utility valuations.",
+            "score": 68,
+            "selected": true
+          },
+          {
+            "display_name": "Qwen",
+            "execution_status": "SUCCESS",
+            "provider": "qwen",
+            "rank": 2,
+            "reason": "Strong Q3 with adjusted EBITDA €4.6B (up from €3.4B), expects full-year earnings at upper end with 35% increase. Analyst targets €70.42-70.74 suggest 19-23% upside. Major catalysts include hydrogen power station contracts and €19.6B US investment plan.",
+            "risk": "Trading at €59.02 near 52-week high (€59.48) with technical sell signal since Nov 24; risk of profit-taking at resistance despite strong fundamentals.",
+            "score": 65,
+            "selected": true
+          },
+          {
+            "display_name": "Meta",
+            "execution_status": "SUCCESS",
+            "provider": "meta",
+            "rank": 1,
+            "reason": "Nine-month adjusted EBITDA EUR4.6bn up 35% with guidance to upper end, plus clustered Buys including Barclays to EUR73, Santander to EUR77.5 and Goldman to EUR74. Defensive utility suits choppy tape.",
+            "risk": "Heavy capex and negative free cash flow keep leverage sensitive; any cut to 2026 guidance or dividend would quickly reverse momentum.",
+            "score": 70,
+            "selected": true
+          }
+        ],
+        "review_date": "2026-12-02",
+        "review_run_identity": 208,
+        "reviewed_at": "2026-12-02T07:25:18.588153+00:00",
+        "source_path": "reports/llm-reviews/multi-llm-review-de-2026-12-02.json",
+        "successful_provider_count": 4,
+        "successful_provider_set": [
+          "gemini",
+          "deepseek",
+          "qwen",
+          "meta"
+        ]
+      },
+      "next_architecture": {
+        "canonical": {
+          "directional_basis": "TECHNICAL_LONG",
+          "recommendation_membership": true,
+          "route": "OPEN_CONFIRMATION_LONG",
+          "state": null,
+          "status": "CANONICAL_ROUTED"
+        },
+        "causal": {
+          "items": [
+            {
+              "direction": "POSITIVE",
+              "headline": "TotalEnergies, RWE to Combine 3 German Offshore Sites Into 5GW Wind Hub",
+              "scope": "COMPANY",
+              "transmission": "DIRECT_HIGH"
+            },
+            {
+              "direction": "POSITIVE",
+              "headline": "Germany: TotalEnergies and RWE Merge Three Sites to Create a 5 GW Offshore Wind Hub in Germany",
+              "scope": "COMPANY",
+              "transmission": "DIRECT_HIGH"
+            }
+          ],
+          "reason": null,
+          "status": "AVAILABLE"
+        },
+        "deep_review_routing": {
+          "directional_quality_percentile": 57.207207207207205,
+          "eligible": true,
+          "path_safety_percentile": 93.91891891891892,
+          "queue_position": 6,
+          "routing_contract_version": "deep-review-router-v4",
+          "sector": "Utilities",
+          "selected_for_deep_review": true,
+          "severe_weakness_gated": false,
+          "stability_label": "EXTENDED",
+          "stability_quality_percentile": 69.25675675675676
+        },
+        "detailed_position": 50,
+        "final_assessment": {
+          "horizon": "D1_D3",
+          "reasons": [
+            "EXTENDED_WITH_EXHAUSTION_CONFLICT"
+          ],
+          "status": "NO_ACTION"
+        },
+        "price_path": {
+          "momentum_quality": {
+            "clean_continuation_probability": 0.33,
+            "early_opportunity_probability": 0.13,
+            "exhaustion_probability": 0.36,
+            "giveback_probability": 0.16,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "raw": {
+            "d5_alpha_positive_probability": 0.45,
+            "mfe_ge_3_probability": 0.45,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "reason": null,
+          "stability": {
+            "extension_above_mean20_percent": 2.5996323820790757,
+            "label": "EXTENDED",
+            "max_abs_return_5d_percent": 2.6685401723927082,
+            "max_drawdown_20d_percent": 6.948645648056733,
+            "reason": null,
+            "residual_volatility_percent": 1.0400983523670722,
+            "status": "AVAILABLE"
+          },
+          "status": "AVAILABLE"
+        },
+        "reasoning": {
+          "abstain_reason": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "active_provider_set": [
+            "xai",
+            "gemini",
+            "qwen"
+          ],
+          "aggregate_authority_status": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "causal_evidence_sufficiency": "UNAVAILABLE",
+          "continuation_thesis": "ABSTAIN",
+          "failed_or_unavailable_provider_count": 1,
+          "main_risk": null,
+          "main_support": null,
+          "priced_in_risk": "UNKNOWN",
+          "provider_distributions": {
+            "causal_sufficiency_distribution": {
+              "absent_count": 0,
+              "partial_count": 0,
+              "sufficient_count": 2,
+              "unavailable_count": 0
+            },
+            "continuation_distribution": {
+              "abstain_count": 0,
+              "mixed_count": 0,
+              "supported_count": 2,
+              "weak_count": 0
+            },
+            "priced_in_distribution": {
+              "high_count": 0,
+              "low_count": 1,
+              "medium_count": 1,
+              "unknown_count": 0
+            },
+            "transmission_distribution": {
+              "high_count": 2,
+              "low_count": 0,
+              "medium_count": 0,
+              "not_applicable_count": 0,
+              "unknown_count": 0
+            }
+          },
+          "provider_status_counts": {
+            "PROVIDER_AUTHORIZATION_FAILED": 1,
+            "SUCCESS": 2
+          },
+          "status": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "successful_provider_count": 2,
+          "transmission_confidence": "UNKNOWN"
+        },
+        "recommendation_authority": "NONE",
+        "record_identity": "parallel-revision:f063af99078ae4d7ac1123b494241ee801f2fa39eb96be213654d30320097a9c",
+        "symbol": "RWE.DE"
+      },
+      "observation_id": "obs-4af612cb1dbb126e59b95db5",
+      "observed_at": "2026-12-02T08:22:22.315695+01:00",
+      "presentation_group": "WAIT_FOR_PRICE",
+      "price": {
+        "breakout": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 59.48
+        },
+        "currency": "EUR",
+        "current": {
+          "reason": null,
+          "status": "AVAILABLE",
+          "value": 59.02
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 57.87
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 57.48
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 57.42
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 59.93
+        }
+      },
+      "rank": 1,
+      "risk": "中",
+      "run_identity": 208,
+      "score": 44.8,
+      "sector_negative_risk": {
+        "evidence": [],
+        "reason_code": null,
+        "status": "INACTIVE"
+      },
+      "sector_regime": {
+        "availability": "AVAILABLE",
+        "five_session_breadth": 0.6667,
+        "five_session_relative_percent": 1.8404,
+        "five_session_return_percent": 4.0028,
+        "independent_company_catalyst": false,
+        "latest_breadth": 1.0,
+        "latest_relative_percent": 4.7209,
+        "latest_return_percent": 5.4505,
+        "member_count": 3,
+        "prior_relative_percent": -2.8805,
+        "ranking_adjustment": 8.0,
+        "schema_version": "production-sector-regime-v2",
+        "sector": "Utilities",
+        "sector_quota": 3,
+        "state": "REVERSAL_CONFIRMED"
+      },
+      "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "RWE.DE",
+      "symbol_id": "id-64653a5257452e4445"
     }
   ],
   "outcomes": {
@@ -11362,6 +12080,22 @@
       "status": "AVAILABLE",
       "timestamp": "2026-11-25T08:20:58.602833+01:00",
       "value": 56.96
+    },
+    {
+      "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+      "currency": "EUR",
+      "date": "2026-12-02",
+      "horizon": "D0",
+      "observation_id": "obs-4af612cb1dbb126e59b95db5",
+      "provenance": {
+        "run_identity": 208,
+        "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073"
+      },
+      "session": null,
+      "source": "execution-current-price-authority-v1",
+      "status": "AVAILABLE",
+      "timestamp": "2026-12-02T08:22:22.315695+01:00",
+      "value": 59.02
     }
   ],
   "schema_version": "short-invest-dashboard-symbol/6",
@@ -11511,6 +12245,22 @@
         "status": "AVAILABLE",
         "timestamp": "2026-11-25T08:20:58.602833+01:00",
         "value": 56.96
+      },
+      {
+        "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+        "currency": "EUR",
+        "date": "2026-12-02",
+        "horizon": "D0",
+        "observation_id": "obs-4af612cb1dbb126e59b95db5",
+        "provenance": {
+          "run_identity": 208,
+          "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073"
+        },
+        "session": null,
+        "source": "execution-current-price-authority-v1",
+        "status": "AVAILABLE",
+        "timestamp": "2026-12-02T08:22:22.315695+01:00",
+        "value": 59.02
       }
     ],
     "status": "AVAILABLE"

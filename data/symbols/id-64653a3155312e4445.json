@@ -107,12 +107,46 @@
         "run_identity": 200,
         "source_digest": "sha256:ab3e31fff8e2c2f0455aa0fc793915c18fe62bda9dba100cedbd021bd7b15c65"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-02",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-7cd3ce4cc7d5b4fc245adf00",
+      "provenance": {
+        "run_identity": 208,
+        "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073"
+      }
     }
   ],
   "events": [],
   "first_actionable_observation": null,
   "first_retained_observation": "2026-11-16",
-  "generated_at": "2026-11-25T08:20:58.602833+01:00",
+  "generated_at": "2026-12-02T08:22:22.315695+01:00",
   "history_market_context": {
     "additional_sessions": [
       {
@@ -149,16 +183,16 @@
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "1&1 AG                        I"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "de",
     "symbol": "1U1.DE",
     "symbol_id": "id-64653a3155312e4445"
   },
   "latest_actionable_observation": null,
-  "latest_canonical_state": "BACKGROUND_MONITORING",
-  "latest_retained_observation": "2026-11-25",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-02",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -2098,7 +2132,7 @@
     "status": "AVAILABLE"
   },
   "multi_llm_reviews": [],
-  "observation_count": 3,
+  "observation_count": 4,
   "observations": [
     {
       "availability": {
@@ -2760,6 +2794,95 @@
         "state": "MARKET_WEAK"
       },
       "source_digest": "sha256:ab3e31fff8e2c2f0455aa0fc793915c18fe62bda9dba100cedbd021bd7b15c65",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "1U1.DE",
+      "symbol_id": "id-64653a3155312e4445"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "qwen",
+          "rank": 2,
+          "reference_price": {
+            "previous_regular_close": 25.7,
+            "price": 25.450000762939453,
+            "quote_timestamp": "2026-12-01T16:30:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-02",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "de",
+      "multi_llm": null,
+      "observation_id": "obs-7cd3ce4cc7d5b4fc245adf00",
+      "observed_at": "2026-12-02T08:22:22.315695+01:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 208,
+      "score": null,
+      "source_digest": "sha256:9a5caa6410ac5b668821716b654533c80c7e3eb8ba98d0de609b8c173ffca073",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "1U1.DE",
       "symbol_id": "id-64653a3155312e4445"
