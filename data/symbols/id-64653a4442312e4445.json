@@ -583,6 +583,40 @@
         "run_identity": 180,
         "source_digest": "sha256:efa1878f66c14f9c041fc48e811331a2c23edf2c03c67675d8547734953819ec"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-04",
+      "ideal_high": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 320.55
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 318.76
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 318.46
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 335.08
+      },
+      "observation_id": "obs-47ff857c6f61e23bcc6381a4",
+      "provenance": {
+        "run_identity": 212,
+        "source_digest": "sha256:ec6cc4a807f253fc3b0cf2a6b236b9aad7ec417d09b853ce2e8a2b000500c46e"
+      }
     }
   ],
   "events": [
@@ -623,40 +657,7 @@
   ],
   "first_actionable_observation": "2026-10-15",
   "first_retained_observation": "2026-08-26",
-  "generated_at": "2026-11-11T08:20:57.806405+01:00",
-  "history_market_context": {
-    "additional_sessions": [
-      {
-        "close": 327.0,
-        "high": 331.20001220703125,
-        "low": 325.70001220703125,
-        "open": 330.70001220703125,
-        "provenance": [
-          {
-            "class": "OUTCOME_RECORD_RETAINED",
-            "outcome_id": "signal:7d928cf2e5a19c613b5661974c697d34fc91bf272c20bdf633d5cfb7987172ed:r2:db55f96da53d767d38c7",
-            "price_authority": {
-              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
-              "effective_as_of": "2026-11-12",
-              "missing_reason": null,
-              "normalized_data_digest": "sha256:412893b035da4091bcf562b9bc49fc126ffe76fa4cc111ae4db690579737e655",
-              "observed_at": null,
-              "operation": "historical_daily_ohlc",
-              "provider": "YAHOO_FINANCE",
-              "raw_response_digest": null,
-              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
-              "schema_version": "short-invest-provider-observation-reference/1",
-              "success": true
-            },
-            "revision_identity": "002-MATURE_D2-db55f96da53d767d38c7"
-          }
-        ],
-        "session_date": "2026-11-12"
-      }
-    ],
-    "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
-    "investment_semantic_input": false
-  },
+  "generated_at": "2026-12-04T08:21:12.065721+01:00",
   "identity": {
     "company": {
       "reason": null,
@@ -668,8 +669,8 @@
     "symbol_id": "id-64653a4442312e4445"
   },
   "latest_actionable_observation": "2026-11-11",
-  "latest_canonical_state": "OPEN_CONFIRMATION_LONG",
-  "latest_retained_observation": "2026-11-11",
+  "latest_canonical_state": "OVEREXTENDED",
+  "latest_retained_observation": "2026-12-04",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "AVAILABLE",
@@ -3692,6 +3693,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -3779,6 +3791,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -3863,6 +3886,17 @@
             "provider_last_session": "2026-10-30",
             "request_end_exclusive": "2026-10-31",
             "request_start": "2026-09-15",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -3974,6 +4008,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4047,6 +4092,17 @@
             "provider_last_session": "2026-10-30",
             "request_end_exclusive": "2026-10-31",
             "request_start": "2026-09-15",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -4126,6 +4182,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4199,6 +4266,17 @@
             "provider_last_session": "2026-10-30",
             "request_end_exclusive": "2026-10-31",
             "request_start": "2026-09-15",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -4278,6 +4356,17 @@
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4351,6 +4440,17 @@
             "provider_last_session": "2026-10-30",
             "request_end_exclusive": "2026-10-31",
             "request_start": "2026-09-15",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
             "source": "Daily production StockSnapshot.completed_daily_bars"
           },
           {
@@ -4429,6 +4529,17 @@
         "open": 315.0,
         "provenance": [
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4482,6 +4593,17 @@
         "low": 309.79998779296875,
         "open": 315.3999938964844,
         "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
@@ -4558,6 +4680,17 @@
         "open": 324.20001220703125,
         "provenance": [
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-09T08:20:00.666721+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4622,6 +4755,17 @@
         "open": 315.1000061035156,
         "provenance": [
           {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-11T08:20:57.806405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -4634,6 +4778,363 @@
           }
         ],
         "session_date": "2026-11-10"
+      },
+      {
+        "close": 327.5,
+        "content_digest": "sha256:5cab06007aebdc28826456d89be1df927f13f0925bd6c06b30982489b10d284a",
+        "high": 327.5,
+        "low": 319.29998779296875,
+        "open": 320.1000061035156,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-11"
+      },
+      {
+        "close": 327.0,
+        "content_digest": "sha256:c6d5c9662995f4206d62a437ccf10144fd54fc15cbb3e22245f7c80317e487e9",
+        "high": 331.20001220703125,
+        "low": 325.70001220703125,
+        "open": 330.70001220703125,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-12"
+      },
+      {
+        "close": 330.3999938964844,
+        "content_digest": "sha256:86ec138b8879e086329475cb57a3b86ce16a9436e99bbbc826315a81a94135a3",
+        "high": 332.0,
+        "low": 325.79998779296875,
+        "open": 326.79998779296875,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-13"
+      },
+      {
+        "close": 329.5,
+        "content_digest": "sha256:0406f9649e726f1052b18282b4a9cfbbbce082a6faa5cbab00d810d56a2358bf",
+        "high": 333.0,
+        "low": 329.20001220703125,
+        "open": 331.1000061035156,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-16"
+      },
+      {
+        "close": 324.20001220703125,
+        "content_digest": "sha256:1a613d0be86fd171532e013fb05a083b3827236192e3cf039dff03aeedf392d2",
+        "high": 329.8999938964844,
+        "low": 323.79998779296875,
+        "open": 328.3999938964844,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-17"
+      },
+      {
+        "close": 323.8999938964844,
+        "content_digest": "sha256:7c370d52a9552d034545c817581bf1993c0143515a6bf3fd901cc80ce911021e",
+        "high": 326.20001220703125,
+        "low": 322.5,
+        "open": 324.0,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-18"
+      },
+      {
+        "close": 320.79998779296875,
+        "content_digest": "sha256:e544d681f25821fe3d6eb47d26d216e7537e2891b2261f7b0e569642cced0bec",
+        "high": 323.6000061035156,
+        "low": 319.8999938964844,
+        "open": 323.3999938964844,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-19"
+      },
+      {
+        "close": 315.1000061035156,
+        "content_digest": "sha256:1e51421882f31ddd6762534c872e99bce2aebca760c6e147dffa05b7c1eb6223",
+        "high": 319.8999938964844,
+        "low": 314.29998779296875,
+        "open": 318.70001220703125,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-20"
+      },
+      {
+        "close": 310.8999938964844,
+        "content_digest": "sha256:0396cdeb92906484ec8fef210132f8c2af4a8bed0b708f344e773b46c6e71aed",
+        "high": 312.6000061035156,
+        "low": 307.1000061035156,
+        "open": 312.0,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-23"
+      },
+      {
+        "close": 316.3999938964844,
+        "content_digest": "sha256:8c756bceb6a0759a3f8872ec05b00c6e51da0e1fadd1bb9a42e54fc7a89158b6",
+        "high": 316.3999938964844,
+        "low": 309.6000061035156,
+        "open": 310.0,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-24"
+      },
+      {
+        "close": 312.70001220703125,
+        "content_digest": "sha256:fed079c47ba941eb1394ce15000c6b43e42db15e9a1f75e5b98624e76ece58f4",
+        "high": 317.3999938964844,
+        "low": 312.20001220703125,
+        "open": 315.70001220703125,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-25"
+      },
+      {
+        "close": 317.20001220703125,
+        "content_digest": "sha256:b37b9d6981a49b654bab1d5c695074af991889fa76bf5710bd4cf1d7f4fc146e",
+        "high": 318.20001220703125,
+        "low": 312.0,
+        "open": 312.0,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-26"
+      },
+      {
+        "close": 319.79998779296875,
+        "content_digest": "sha256:8024a3c97552113ea653d9746a9b343b2f6a1ff19e995b36ffdc459441b4bc0c",
+        "high": 319.79998779296875,
+        "low": 315.5,
+        "open": 315.5,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-27"
+      },
+      {
+        "close": 318.8999938964844,
+        "content_digest": "sha256:21f91e95c50f9fc8180065fd80153837b71ed19dbf0415bcfb678f59c9aa4f3a",
+        "high": 319.79998779296875,
+        "low": 317.0,
+        "open": 319.3999938964844,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-30"
+      },
+      {
+        "close": 319.79998779296875,
+        "content_digest": "sha256:acea7a0f312dd6771b76230460307c9bf39bbefef887026d31acf83bb3972e92",
+        "high": 322.0,
+        "low": 318.0,
+        "open": 319.70001220703125,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-01"
+      },
+      {
+        "close": 321.70001220703125,
+        "content_digest": "sha256:e9c639c403a54819fd052efc8a1c9018e53e325de8dabae33e7054570a15bf5e",
+        "high": 323.1000061035156,
+        "low": 317.5,
+        "open": 319.6000061035156,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-02"
+      },
+      {
+        "close": 307.3999938964844,
+        "content_digest": "sha256:66b49146e04dd54a7a3d8d2da7a2d92177e36070127d3c84a06f2a35afa5ab8a",
+        "high": 319.8999938964844,
+        "low": 305.29998779296875,
+        "open": 319.8999938964844,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-04T08:21:12.065721+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 212,
+            "provenance_digest": "sha256:a2e547db5cab957d458de14890190c88480fbfa06f4abb5a343de7b6b224e073",
+            "provider_last_session": "2026-12-03",
+            "request_end_exclusive": "2026-12-04",
+            "request_start": "2026-10-19",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-03"
       }
     ],
     "currency": "EUR",
@@ -5358,7 +5859,7 @@
       ]
     }
   ],
-  "observation_count": 17,
+  "observation_count": 18,
   "observations": [
     {
       "availability": {
@@ -8703,6 +9204,208 @@
       "source_schema_version": "production-snapshot-v2",
       "symbol": "DB1.DE",
       "symbol_id": "id-64653a4442312e4445"
+    },
+    {
+      "availability": {
+        "canonical_price": "AVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "AVAILABLE",
+        "risk": "AVAILABLE",
+        "score": "AVAILABLE"
+      },
+      "canonical_state": "OVEREXTENDED",
+      "company": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": "DEUTSCHE BOERSE AG            N"
+      },
+      "constraint_codes": [
+        "CATALYST_NOT_ACTIONABLE",
+        "CATALYST_UNVERIFIED",
+        "EXCESSIVE_GAP"
+      ],
+      "date": "2026-12-04",
+      "decision_reason": "OVEREXTENDED",
+      "directional_basis": "NO_LONG_THESIS",
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {
+        "blockers": [
+          "execution_plan_incomplete"
+        ],
+        "missing_fields": [
+          "current_price_authority"
+        ],
+        "state": "EXECUTION_EVIDENCE_BLOCKED",
+        "volume": {
+          "asof_authority": "STAGE_U_RUN_CUTOFF",
+          "contract_digest": "c01bf6cfa6545535f07ac3f7edac90a613887cf62be5bb5fe25a116a421b41dd",
+          "contract_version": "execution-volume-confirmation-v2",
+          "method": "stage_u_volume / stage_u_reference_volume",
+          "numerator_volume": 573521.0,
+          "observation_asof": "2026-12-04T08:19:00.707851+01:00",
+          "passed": false,
+          "reason": null,
+          "reference_volume": 633251.0,
+          "relative_volume": 0.9056772117217343,
+          "source": "Yahoo Stage U daily quote",
+          "status": "AVAILABLE",
+          "threshold": 1.5
+        }
+      },
+      "market": "de",
+      "multi_llm": null,
+      "next_architecture": {
+        "canonical": {
+          "directional_basis": "NO_LONG_THESIS",
+          "recommendation_membership": true,
+          "route": "OVEREXTENDED",
+          "state": null,
+          "status": "CANONICAL_ROUTED"
+        },
+        "causal": {
+          "items": [],
+          "reason": "NO_QUALIFYING_EVIDENCE",
+          "status": "NO_QUALIFYING_EVIDENCE"
+        },
+        "deep_review_routing": {
+          "directional_quality_percentile": 14.414414414414415,
+          "eligible": true,
+          "path_safety_percentile": 58.9527027027027,
+          "queue_position": null,
+          "routing_contract_version": "deep-review-router-v4",
+          "sector": "Financial Services",
+          "selected_for_deep_review": false,
+          "severe_weakness_gated": false,
+          "stability_label": "VOLATILE",
+          "stability_quality_percentile": 64.52702702702703
+        },
+        "detailed_position": 9,
+        "final_assessment": {
+          "horizon": "D1_D3",
+          "reasons": [],
+          "status": "NOT_ASSESSED"
+        },
+        "price_path": {
+          "momentum_quality": {
+            "clean_continuation_probability": 0.24,
+            "early_opportunity_probability": 0.18,
+            "exhaustion_probability": 0.46,
+            "giveback_probability": 0.27,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "raw": {
+            "d5_alpha_positive_probability": 0.27,
+            "mfe_ge_3_probability": 0.7,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "reason": null,
+          "stability": {
+            "extension_above_mean20_percent": 0.0,
+            "label": "VOLATILE",
+            "max_abs_return_5d_percent": 4.445140742283849,
+            "max_drawdown_20d_percent": 6.961259208499257,
+            "reason": null,
+            "residual_volatility_percent": 1.7208880539341098,
+            "status": "AVAILABLE"
+          },
+          "status": "AVAILABLE"
+        },
+        "reasoning": {
+          "abstain_reason": null,
+          "active_provider_set": [],
+          "aggregate_authority_status": null,
+          "causal_evidence_sufficiency": null,
+          "continuation_thesis": "NOT_EVALUATED",
+          "failed_or_unavailable_provider_count": null,
+          "main_risk": null,
+          "main_support": null,
+          "priced_in_risk": "UNKNOWN",
+          "provider_distributions": {},
+          "provider_status_counts": {},
+          "status": "NOT_EVALUATED",
+          "successful_provider_count": null,
+          "transmission_confidence": "UNKNOWN"
+        },
+        "recommendation_authority": "NONE",
+        "record_identity": "parallel-revision:f219aeb202cf9db00f355cd326cfc05e51cee7c61f6e011b875c25e2db85efe7",
+        "symbol": "DB1.DE"
+      },
+      "observation_id": "obs-47ff857c6f61e23bcc6381a4",
+      "observed_at": "2026-12-04T08:21:12.065721+01:00",
+      "presentation_group": "BLOCKED",
+      "price": {
+        "breakout": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 333.0
+        },
+        "currency": "EUR",
+        "current": {
+          "reason": null,
+          "status": "AVAILABLE",
+          "value": 310.4
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 320.55
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 318.76
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 318.46
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 335.08
+        }
+      },
+      "rank": 12,
+      "risk": "高",
+      "run_identity": 212,
+      "score": 29.9,
+      "sector_negative_risk": {
+        "evidence": [],
+        "reason_code": null,
+        "status": "INACTIVE"
+      },
+      "source_digest": "sha256:ec6cc4a807f253fc3b0cf2a6b236b9aad7ec417d09b853ce2e8a2b000500c46e",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "DB1.DE",
+      "symbol_id": "id-64653a4442312e4445"
     }
   ],
   "outcomes": {
@@ -9881,6 +10584,22 @@
       "status": "AVAILABLE",
       "timestamp": "2026-11-11T08:20:57.806405+01:00",
       "value": 320.8
+    },
+    {
+      "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+      "currency": "EUR",
+      "date": "2026-12-04",
+      "horizon": "D0",
+      "observation_id": "obs-47ff857c6f61e23bcc6381a4",
+      "provenance": {
+        "run_identity": 212,
+        "source_digest": "sha256:ec6cc4a807f253fc3b0cf2a6b236b9aad7ec417d09b853ce2e8a2b000500c46e"
+      },
+      "session": null,
+      "source": "execution-current-price-authority-v1",
+      "status": "AVAILABLE",
+      "timestamp": "2026-12-04T08:21:12.065721+01:00",
+      "value": 310.4
     }
   ],
   "schema_version": "short-invest-dashboard-symbol/6",
@@ -10014,6 +10733,22 @@
         "status": "AVAILABLE",
         "timestamp": "2026-11-11T08:20:57.806405+01:00",
         "value": 320.8
+      },
+      {
+        "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+        "currency": "EUR",
+        "date": "2026-12-04",
+        "horizon": "D0",
+        "observation_id": "obs-47ff857c6f61e23bcc6381a4",
+        "provenance": {
+          "run_identity": 212,
+          "source_digest": "sha256:ec6cc4a807f253fc3b0cf2a6b236b9aad7ec417d09b853ce2e8a2b000500c46e"
+        },
+        "session": null,
+        "source": "execution-current-price-authority-v1",
+        "status": "AVAILABLE",
+        "timestamp": "2026-12-04T08:21:12.065721+01:00",
+        "value": 310.4
       }
     ],
     "status": "AVAILABLE"
