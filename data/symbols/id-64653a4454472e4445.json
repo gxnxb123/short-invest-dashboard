@@ -686,6 +686,55 @@
         "thesis_id": "TH-66efab2c75b0fe3f8219",
         "thesis_start_date": "2026-12-02",
         "thesis_state": "CONTINUE"
+      },
+      {
+        "current_mfe_capture_ratio": 0.8821917464617368,
+        "current_price": 46.130001068115234,
+        "current_return": 7.504081174908972,
+        "eligibility_provenance": "ELIGIBLE",
+        "engine_cohort": "swing-v1",
+        "entry_price": 42.90999984741211,
+        "evaluation_effective_at": "2026-12-05T04:40:54.417548+00:00",
+        "evaluation_mode": "BOOTSTRAP_RECONSTRUCTED",
+        "evaluation_session": "2026-12-04",
+        "evaluation_timestamp": "2026-12-05T04:40:54.417548+00:00",
+        "feature_digest": "da5788497e4853cfa53ac9ae6ad73fad7ec6b29fc37676b74c11178bbc921ffa",
+        "first_recommendation_id": 2226,
+        "giveback_from_peak": 0.11780825353826087,
+        "invalidation_state": false,
+        "latest_event_id": null,
+        "latest_event_polarity": null,
+        "latest_recommendation_date": "2026-12-02",
+        "latest_recommendation_id": 2226,
+        "lifecycle_state": "CONTINUE",
+        "linked_review_recommendation_id": null,
+        "market": "de",
+        "original_catalyst": null,
+        "original_event_anchor_id": null,
+        "peak_price": 46.560001373291016,
+        "peak_to_current_pp": -1.0020981279535555,
+        "price_overlay": "NONE",
+        "prospective_created_at": null,
+        "prospective_recommendation_id": null,
+        "provenance_status": "BOOTSTRAP_RECONSTRUCTED",
+        "reason_codes": [
+          "WITHIN_D5_WINDOW",
+          "THESIS_INTACT",
+          "NO_ADVERSE_UPDATE",
+          "PRICE_PATH_AVAILABLE"
+        ],
+        "recommendation_count": 1,
+        "retention_authority": "Lifecycle Shadow",
+        "retention_digest": "sha256:8fab9b9a5f8bd84b2bd9ccfb415d4f894f37deaeb2c8190ea9d225852433f005",
+        "rule_version": "lifecycle-shadow-v2",
+        "running_mae": -0.2563519243596435,
+        "running_mfe": 8.506179302862527,
+        "schema_version": "short-invest-retained-lifecycle/1",
+        "source_snapshot_digest": "sha256:2a68275aa659d2f5367d9b0220ce778038263638d986322219f439fea198ba2b",
+        "symbol": "DTG.DE",
+        "thesis_id": "TH-66efab2c75b0fe3f8219",
+        "thesis_start_date": "2026-12-02",
+        "thesis_state": "CONTINUE"
       }
     ],
     "status": "AVAILABLE"
@@ -9658,32 +9707,70 @@
             "return_percent": null,
             "session_date": "2026-12-03",
             "status": "AVAILABLE"
+          },
+          {
+            "benchmark": {
+              "close": 25917.05078125,
+              "high": 25996.25,
+              "low": 25683.2890625,
+              "open": 25721.390625,
+              "return_percent": 1.4016698321104748
+            },
+            "benchmark_relative_return_percent": null,
+            "close": null,
+            "high": null,
+            "horizon": "D+2",
+            "low": null,
+            "open": null,
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-04",
+              "missing_reason": "PRICE_DATA_NOT_RETAINED",
+              "normalized_data_digest": null,
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": false
+            },
+            "return_percent": null,
+            "session_date": "2026-12-04",
+            "status": "UNAVAILABLE"
           }
         ],
-        "matured_through_session": "2026-12-03",
-        "maturity_state": "MATURE_D1",
+        "matured_through_session": "2026-12-04",
+        "maturity_state": "MATURE_D2",
         "observation_id": "obs-4e10690dcfb7231f245dde52",
-        "outcome_id": "signal:7e47c8a2d7e5bd9f625830fac79b2a70d11203265d1438f12092446b8dbdb4fa:r1:35bcbded73b5e0406b14",
+        "outcome_id": "signal:7e47c8a2d7e5bd9f625830fac79b2a70d11203265d1438f12092446b8dbdb4fa:r2:7812c7a5224f5fc3a33f",
         "provenance": {
-          "record_digest": "sha256:36087466ae379710f7f48ec25e032908fa5e073ed4708a6ce4a20090b624a207",
-          "retention_digest": "sha256:aca2c28843221995751570cc0ad3463da224a0c15cec9f7b65f887162ad2553e",
+          "record_digest": "sha256:31b3ba8d7f66fc95a98d380af34d51445168e5c139d6f2570037faddd0c0df0b",
+          "retention_digest": "sha256:c5b664a54829245b0dae5193a76ee5f21041f09bffb17abb0a9dde84fa9a09cf",
           "source_schema_version": "short-invest-outcome-record/3"
         },
         "reference_authority": {
           "reason": "CANONICAL_CURRENT_PRICE_AUTHORITY_NOT_RETAINED",
           "status": "UNAVAILABLE"
         },
-        "revision": 1,
+        "revision": 2,
         "revisions": [
           {
             "available_horizons": 2,
             "maturity_state": "MATURE_D1",
             "revision": 1,
             "revision_identity": "001-MATURE_D1-35bcbded73b5e0406b14",
+            "selected": false
+          },
+          {
+            "available_horizons": 2,
+            "maturity_state": "MATURE_D2",
+            "revision": 2,
+            "revision_identity": "002-MATURE_D2-7812c7a5224f5fc3a33f",
             "selected": true
           }
         ],
-        "selected_revision_identity": "001-MATURE_D1-35bcbded73b5e0406b14",
+        "selected_revision_identity": "002-MATURE_D2-7812c7a5224f5fc3a33f",
         "signal_id": "signal:7e47c8a2d7e5bd9f625830fac79b2a70d11203265d1438f12092446b8dbdb4fa",
         "terminal_outcomes": {
           "D+1": null,

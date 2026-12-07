@@ -685,12 +685,46 @@
         "run_identity": 203,
         "source_digest": "sha256:6c71dd20cd75e52b559b0e4374e46f7099bafff2c0879e7a4dfb8448c3a76bcd"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-07",
+      "ideal_high": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 185.55
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 184.6
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 184.38
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": 191.62
+      },
+      "observation_id": "obs-bd72f236f28c309246ca1b6f",
+      "provenance": {
+        "run_identity": 214,
+        "source_digest": "sha256:2a07eb0c7e3dc84e664bf5aa28a5b882a2d418c53a4e6bd024589e8a8554b738"
+      }
     }
   ],
   "events": [],
   "first_actionable_observation": "2026-10-22",
   "first_retained_observation": "2026-09-01",
-  "generated_at": "2026-11-27T08:21:05.508405+01:00",
+  "generated_at": "2026-12-07T08:20:51.192990+01:00",
   "identity": {
     "company": {
       "reason": null,
@@ -701,9 +735,9 @@
     "symbol": "HEI.DE",
     "symbol_id": "id-64653a4845492e4445"
   },
-  "latest_actionable_observation": "2026-11-27",
+  "latest_actionable_observation": "2026-12-07",
   "latest_canonical_state": "OPEN_CONFIRMATION_LONG",
-  "latest_retained_observation": "2026-11-27",
+  "latest_retained_observation": "2026-12-07",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "AVAILABLE",
@@ -1913,6 +1947,55 @@
         "running_mfe": 1.5074040655493004,
         "schema_version": "short-invest-retained-lifecycle/1",
         "source_snapshot_digest": "sha256:1d068f345b71bebc83c871916179a677540807b6722719d184f87bd545ec8b40",
+        "symbol": "HEI.DE",
+        "thesis_id": "TH-a947b6441a7c9cba1b9f",
+        "thesis_start_date": "2026-11-27",
+        "thesis_state": "CONTINUE"
+      },
+      {
+        "current_mfe_capture_ratio": 0.8837210127570463,
+        "current_price": 189.5500030517578,
+        "current_return": 2.0457620736246573,
+        "eligibility_provenance": "ELIGIBLE",
+        "engine_cohort": "swing-v1",
+        "entry_price": 185.75,
+        "evaluation_effective_at": "2026-12-05T04:40:54.417548+00:00",
+        "evaluation_mode": "BOOTSTRAP_RECONSTRUCTED",
+        "evaluation_session": "2026-12-04",
+        "evaluation_timestamp": "2026-12-05T04:40:54.417548+00:00",
+        "feature_digest": "8e90c9b130704c941825dc04c9c699c132c6f7da4518b59f8e79367fbe8bfa3d",
+        "first_recommendation_id": 2162,
+        "giveback_from_peak": 0.11627898724295169,
+        "invalidation_state": false,
+        "latest_event_id": null,
+        "latest_event_polarity": null,
+        "latest_recommendation_date": "2026-11-27",
+        "latest_recommendation_id": 2162,
+        "lifecycle_state": "CONTINUE",
+        "linked_review_recommendation_id": 2162,
+        "market": "de",
+        "original_catalyst": null,
+        "original_event_anchor_id": null,
+        "peak_price": 190.0500030517578,
+        "peak_to_current_pp": -0.2691790040376896,
+        "price_overlay": "NONE",
+        "prospective_created_at": null,
+        "prospective_recommendation_id": null,
+        "provenance_status": "BOOTSTRAP_RECONSTRUCTED",
+        "reason_codes": [
+          "WITHIN_D5_WINDOW",
+          "THESIS_INTACT",
+          "NO_ADVERSE_UPDATE",
+          "PRICE_PATH_AVAILABLE"
+        ],
+        "recommendation_count": 1,
+        "retention_authority": "Lifecycle Shadow",
+        "retention_digest": "sha256:a6dfd9a927261968a36f0635361d357a103e0a5bada9a6c2905bdf28030dd880",
+        "rule_version": "lifecycle-shadow-v2",
+        "running_mae": -1.7765830695869789,
+        "running_mfe": 2.314941077662347,
+        "schema_version": "short-invest-retained-lifecycle/1",
+        "source_snapshot_digest": "sha256:fb3e6aafe7ad95e4291817c5a77914e47d75926eb8624b8f14b2d791e36660ee",
         "symbol": "HEI.DE",
         "thesis_id": "TH-a947b6441a7c9cba1b9f",
         "thesis_start_date": "2026-11-27",
@@ -6082,6 +6165,17 @@
         "open": 143.6999969482422,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-05T08:23:00.174642+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6288,6 +6382,17 @@
         "open": 146.0,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-05T08:23:00.174642+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6429,6 +6534,17 @@
         "low": 145.89999389648438,
         "open": 147.5500030517578,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-05T08:23:00.174642+01:00",
             "acquisition_status": "COMPLETE",
@@ -6624,6 +6740,17 @@
         "open": 150.89999389648438,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-05T08:23:00.174642+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6742,6 +6869,17 @@
         "low": 154.35000610351562,
         "open": 155.35000610351562,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-05T08:23:00.174642+01:00",
             "acquisition_status": "COMPLETE",
@@ -6872,6 +7010,17 @@
         "open": 173.0,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -6958,6 +7107,17 @@
         "open": 182.1999969482422,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -7011,6 +7171,17 @@
         "low": 179.39999389648438,
         "open": 182.8000030517578,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
@@ -7066,6 +7237,17 @@
         "open": 183.0,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -7119,6 +7301,17 @@
         "low": 176.85000610351562,
         "open": 178.89999389648438,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
@@ -7174,6 +7367,17 @@
         "open": 177.5,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -7216,6 +7420,17 @@
         "low": 174.75,
         "open": 176.0,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
@@ -7260,6 +7475,17 @@
         "open": 176.3000030517578,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -7303,6 +7529,17 @@
         "open": 177.75,
         "provenance": [
           {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
+          {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
             "class": "PROSPECTIVE_RETAINED",
@@ -7345,6 +7582,17 @@
         "low": 171.5500030517578,
         "open": 173.6999969482422,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
@@ -7409,6 +7657,17 @@
         "low": 174.9499969482422,
         "open": 180.8000030517578,
         "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          },
           {
             "acquired_at": "2026-11-27T08:21:05.508405+01:00",
             "acquisition_status": "COMPLETE",
@@ -7475,6 +7734,132 @@
           }
         ],
         "session_date": "2026-11-26"
+      },
+      {
+        "close": 187.0500030517578,
+        "content_digest": "sha256:4e0b1d4e10c956924a575d8e2439ffa85dc0966d9a072af2bf974da8e27b28e1",
+        "high": 187.10000610351562,
+        "low": 184.4499969482422,
+        "open": 185.75,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-27"
+      },
+      {
+        "close": 183.60000610351562,
+        "content_digest": "sha256:2e8f8323290966132db124f3338e635452b2031fa42c1da8c06645b78b818c7c",
+        "high": 188.5500030517578,
+        "low": 183.60000610351562,
+        "open": 187.5,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-11-30"
+      },
+      {
+        "close": 183.8000030517578,
+        "content_digest": "sha256:d82ea4fbc19fb463b37bbfe82f69efa0455c7b6a40cd2d1b86c96c58bb72751a",
+        "high": 186.8000030517578,
+        "low": 182.4499969482422,
+        "open": 185.9499969482422,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-01"
+      },
+      {
+        "close": 183.5,
+        "content_digest": "sha256:74623f7674080ea8ff72e7aee33864dba3faf5e0e3a4abd137212ace5f407e7b",
+        "high": 186.5,
+        "low": 183.5,
+        "open": 185.4499969482422,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-02"
+      },
+      {
+        "close": 185.5500030517578,
+        "content_digest": "sha256:4dbaa4537919d92cfb54dc84713213c4efb46aa12f1337d8302ed97f8d8b070e",
+        "high": 186.0500030517578,
+        "low": 182.9499969482422,
+        "open": 183.6999969482422,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-03"
+      },
+      {
+        "close": 189.5500030517578,
+        "content_digest": "sha256:41efae0b0f4f0c83ce3cc1023f737627eb9030737cdb2e9c3176a1d8c024eec2",
+        "high": 190.0500030517578,
+        "low": 185.5,
+        "open": 186.1999969482422,
+        "provenance": [
+          {
+            "acquired_at": "2026-12-07T08:20:51.192990+01:00",
+            "acquisition_status": "COMPLETE",
+            "class": "PROSPECTIVE_RETAINED",
+            "production_run_id": 214,
+            "provenance_digest": "sha256:0ae4c589918a5cce2e66ff6652a159be30b9a19cbfbbbdc73d40671983e55a51",
+            "provider_last_session": "2026-12-04",
+            "request_end_exclusive": "2026-12-05",
+            "request_start": "2026-10-20",
+            "source": "Daily production StockSnapshot.completed_daily_bars"
+          }
+        ],
+        "session_date": "2026-12-04"
       }
     ],
     "currency": "EUR",
@@ -8264,9 +8649,112 @@
         "qwen",
         "meta"
       ]
+    },
+    {
+      "active_provider_count": 5,
+      "active_provider_set": [
+        "xai",
+        "gemini",
+        "deepseek",
+        "qwen",
+        "meta"
+      ],
+      "consensus": {
+        "mean_confidence_among_selectors": 64.0,
+        "mean_rank_among_selectors": 2.5,
+        "provider_confidences": {
+          "deepseek": 61,
+          "gemini": 75,
+          "meta": 55,
+          "qwen": 65
+        },
+        "provider_ranks": {
+          "deepseek": 2,
+          "gemini": 3,
+          "meta": 3,
+          "qwen": 2
+        },
+        "short_invest_rank": 6,
+        "successful_provider_count": 4,
+        "symbol": "HEI.DE",
+        "vote_count": 4,
+        "vote_fraction": 1.0
+      },
+      "date": "2026-12-07",
+      "disagreement": [
+        {
+          "symbol": "HEI.DE",
+          "type": "LOW_RANK_HIGH_CONSENSUS"
+        }
+      ],
+      "observation_id": "obs-bd72f236f28c309246ca1b6f",
+      "packet_digest": "ddfa57286c318bf63af69bf3921b449ef6e77e30ed774a997f5cc635c89bd6c1",
+      "providers": [
+        {
+          "display_name": "Grok",
+          "execution_status": "PROVIDER_AUTHORIZATION_FAILED",
+          "provider": "xai",
+          "rank": null,
+          "reason": null,
+          "risk": null,
+          "score": null,
+          "selected": false
+        },
+        {
+          "display_name": "Gemini",
+          "execution_status": "SUCCESS",
+          "provider": "gemini",
+          "rank": 3,
+          "reason": "Heidelberg Materials is benefiting from a 'Buy' signal following a 6.5% operating EBIT growth beat in Q3. Improving earnings trends in Europe and strong pricing power in aggregates support margin resilience. Technical indicators like a 14-day RSI of 64 suggest healthy upward momentum without yet reaching overbought levels, while maintaining a consensus 'Buy' rating from major banks.",
+          "risk": "Exposure to energy price spikes and cyclical downturns in the construction sector, particularly if US market recovery remains more modest than expected.",
+          "score": 75,
+          "selected": true
+        },
+        {
+          "display_name": "DeepSeek",
+          "execution_status": "SUCCESS",
+          "provider": "deepseek",
+          "rank": 2,
+          "reason": "JPMorgan named Heidelberg its European building-materials top pick for 2027 on 4 December (€230 target), following RBC's €217 Buy; consensus is Strong Buy near €228 versus €185.55. The shares have reclaimed the 200-day average with RSI only about 57 after a 23% one-month rebound, leaving room for catalyst follow-through.",
+          "risk": "The one-month 23% rebound is extended, and weaker construction or cement-demand data could trigger profit-taking; no company earnings catalyst is due until 2027.",
+          "score": 61,
+          "selected": true
+        },
+        {
+          "display_name": "Qwen",
+          "execution_status": "SUCCESS",
+          "provider": "qwen",
+          "rank": 2,
+          "reason": "Solid Q3 results (revenue +10%, operating income +9%) with confirmed 2026 outlook. Analyst target €207.33 suggests upside from current €183-188 levels. Strong multi-year fundamentals with pricing discipline and efficiency gains supporting margins.",
+          "risk": "Recent price weakness despite strong earnings; construction materials sector exposure to economic slowdown risks and potential demand softness in key European markets.",
+          "score": 65,
+          "selected": true
+        },
+        {
+          "display_name": "Meta",
+          "execution_status": "SUCCESS",
+          "provider": "meta",
+          "rank": 3,
+          "reason": "Q3 revenue +10% to EUR6.41bn, operating result +9% with confirmed EUR3.40-3.65bn 2026 outlook and expanded savings; RBC EUR217 and Goldman EUR220 Buys imply upside.",
+          "risk": "No results until Feb 25, 2027; AlphaValue cut EPS on depreciation/financing costs and cyclical demand could stall momentum.",
+          "score": 55,
+          "selected": true
+        }
+      ],
+      "review_date": "2026-12-07",
+      "review_run_identity": 214,
+      "reviewed_at": "2026-12-07T07:22:35.589704+00:00",
+      "source_path": "reports/llm-reviews/multi-llm-review-de-2026-12-07.json",
+      "successful_provider_count": 4,
+      "successful_provider_set": [
+        "gemini",
+        "deepseek",
+        "qwen",
+        "meta"
+      ]
     }
   ],
-  "observation_count": 20,
+  "observation_count": 21,
   "observations": [
     {
       "availability": {
@@ -12578,6 +13066,364 @@
       "source_schema_version": "production-snapshot-v2",
       "symbol": "HEI.DE",
       "symbol_id": "id-64653a4845492e4445"
+    },
+    {
+      "availability": {
+        "canonical_price": "AVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "AVAILABLE",
+        "rank": "AVAILABLE",
+        "risk": "AVAILABLE",
+        "score": "AVAILABLE"
+      },
+      "canonical_state": "OPEN_CONFIRMATION_LONG",
+      "company": {
+        "reason": null,
+        "status": "KNOWN",
+        "value": "Heidelberg Materials AG       I"
+      },
+      "constraint_codes": [
+        "CATALYST_NOT_ACTIONABLE",
+        "CATALYST_UNVERIFIED"
+      ],
+      "date": "2026-12-07",
+      "decision_reason": "EXECUTION_CONFIRMATION_REQUIRED",
+      "directional_basis": "TECHNICAL_LONG",
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {
+        "blockers": [],
+        "missing_fields": [
+          "current_price_authority"
+        ],
+        "state": "EXECUTION_EVIDENCE_PARTIAL",
+        "volume": {
+          "asof_authority": "STAGE_U_RUN_CUTOFF",
+          "contract_digest": "a79fc752a7a41fbea5882c90701f76c02ef74b61d3de05281b11ea71654849dd",
+          "contract_version": "execution-volume-confirmation-v2",
+          "method": "stage_u_volume / stage_u_reference_volume",
+          "numerator_volume": 309289.0,
+          "observation_asof": "2026-12-07T08:18:45.916272+01:00",
+          "passed": false,
+          "reason": null,
+          "reference_volume": 385313.0,
+          "relative_volume": 0.8026954709547822,
+          "source": "Yahoo Stage U daily quote",
+          "status": "AVAILABLE",
+          "threshold": 1.5
+        }
+      },
+      "market": "de",
+      "multi_llm": {
+        "active_provider_count": 5,
+        "active_provider_set": [
+          "xai",
+          "gemini",
+          "deepseek",
+          "qwen",
+          "meta"
+        ],
+        "consensus": {
+          "mean_confidence_among_selectors": 64.0,
+          "mean_rank_among_selectors": 2.5,
+          "provider_confidences": {
+            "deepseek": 61,
+            "gemini": 75,
+            "meta": 55,
+            "qwen": 65
+          },
+          "provider_ranks": {
+            "deepseek": 2,
+            "gemini": 3,
+            "meta": 3,
+            "qwen": 2
+          },
+          "short_invest_rank": 6,
+          "successful_provider_count": 4,
+          "symbol": "HEI.DE",
+          "vote_count": 4,
+          "vote_fraction": 1.0
+        },
+        "disagreement": [
+          {
+            "symbol": "HEI.DE",
+            "type": "LOW_RANK_HIGH_CONSENSUS"
+          }
+        ],
+        "packet_digest": "ddfa57286c318bf63af69bf3921b449ef6e77e30ed774a997f5cc635c89bd6c1",
+        "providers": [
+          {
+            "display_name": "Grok",
+            "execution_status": "PROVIDER_AUTHORIZATION_FAILED",
+            "provider": "xai",
+            "rank": null,
+            "reason": null,
+            "risk": null,
+            "score": null,
+            "selected": false
+          },
+          {
+            "display_name": "Gemini",
+            "execution_status": "SUCCESS",
+            "provider": "gemini",
+            "rank": 3,
+            "reason": "Heidelberg Materials is benefiting from a 'Buy' signal following a 6.5% operating EBIT growth beat in Q3. Improving earnings trends in Europe and strong pricing power in aggregates support margin resilience. Technical indicators like a 14-day RSI of 64 suggest healthy upward momentum without yet reaching overbought levels, while maintaining a consensus 'Buy' rating from major banks.",
+            "risk": "Exposure to energy price spikes and cyclical downturns in the construction sector, particularly if US market recovery remains more modest than expected.",
+            "score": 75,
+            "selected": true
+          },
+          {
+            "display_name": "DeepSeek",
+            "execution_status": "SUCCESS",
+            "provider": "deepseek",
+            "rank": 2,
+            "reason": "JPMorgan named Heidelberg its European building-materials top pick for 2027 on 4 December (€230 target), following RBC's €217 Buy; consensus is Strong Buy near €228 versus €185.55. The shares have reclaimed the 200-day average with RSI only about 57 after a 23% one-month rebound, leaving room for catalyst follow-through.",
+            "risk": "The one-month 23% rebound is extended, and weaker construction or cement-demand data could trigger profit-taking; no company earnings catalyst is due until 2027.",
+            "score": 61,
+            "selected": true
+          },
+          {
+            "display_name": "Qwen",
+            "execution_status": "SUCCESS",
+            "provider": "qwen",
+            "rank": 2,
+            "reason": "Solid Q3 results (revenue +10%, operating income +9%) with confirmed 2026 outlook. Analyst target €207.33 suggests upside from current €183-188 levels. Strong multi-year fundamentals with pricing discipline and efficiency gains supporting margins.",
+            "risk": "Recent price weakness despite strong earnings; construction materials sector exposure to economic slowdown risks and potential demand softness in key European markets.",
+            "score": 65,
+            "selected": true
+          },
+          {
+            "display_name": "Meta",
+            "execution_status": "SUCCESS",
+            "provider": "meta",
+            "rank": 3,
+            "reason": "Q3 revenue +10% to EUR6.41bn, operating result +9% with confirmed EUR3.40-3.65bn 2026 outlook and expanded savings; RBC EUR217 and Goldman EUR220 Buys imply upside.",
+            "risk": "No results until Feb 25, 2027; AlphaValue cut EPS on depreciation/financing costs and cyclical demand could stall momentum.",
+            "score": 55,
+            "selected": true
+          }
+        ],
+        "review_date": "2026-12-07",
+        "review_run_identity": 214,
+        "reviewed_at": "2026-12-07T07:22:35.589704+00:00",
+        "source_path": "reports/llm-reviews/multi-llm-review-de-2026-12-07.json",
+        "successful_provider_count": 4,
+        "successful_provider_set": [
+          "gemini",
+          "deepseek",
+          "qwen",
+          "meta"
+        ]
+      },
+      "next_architecture": {
+        "canonical": {
+          "directional_basis": "TECHNICAL_LONG",
+          "recommendation_membership": true,
+          "route": "OPEN_CONFIRMATION_LONG",
+          "state": null,
+          "status": "CANONICAL_ROUTED"
+        },
+        "causal": {
+          "items": [
+            {
+              "direction": "POSITIVE",
+              "headline": "Heidelberg Materials (XTRA:HEI) Stock May Be Undervalued On Its Earnings Power",
+              "scope": "COMPANY",
+              "transmission": "DIRECT_HIGH"
+            }
+          ],
+          "reason": null,
+          "status": "AVAILABLE"
+        },
+        "deep_review_routing": {
+          "directional_quality_percentile": 81.75675675675676,
+          "eligible": true,
+          "path_safety_percentile": 92.0608108108108,
+          "queue_position": 1,
+          "routing_contract_version": "deep-review-router-v4",
+          "sector": "Basic Materials",
+          "selected_for_deep_review": true,
+          "severe_weakness_gated": false,
+          "stability_label": "EXTENDED",
+          "stability_quality_percentile": 71.28378378378379
+        },
+        "detailed_position": 38,
+        "final_assessment": {
+          "horizon": "D1_D3",
+          "reasons": [
+            "EXTENDED_WITH_EXHAUSTION_CONFLICT"
+          ],
+          "status": "NO_ACTION"
+        },
+        "price_path": {
+          "momentum_quality": {
+            "clean_continuation_probability": 0.37,
+            "early_opportunity_probability": 0.29,
+            "exhaustion_probability": 0.39,
+            "giveback_probability": 0.19,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "raw": {
+            "d5_alpha_positive_probability": 0.49,
+            "mfe_ge_3_probability": 0.45,
+            "model_era": {
+              "provider_model_metadata_digest": "sha256:e593f478760f988427805c8585eff4a3c8c45955110aee6a1c758343ee44174d",
+              "provider_model_name": "jev-latest",
+              "provider_release_date": "2026-10-22T02:00:00+00:00"
+            },
+            "reason": null,
+            "status": "SUCCEEDED"
+          },
+          "reason": null,
+          "stability": {
+            "extension_above_mean20_percent": 4.909233745845798,
+            "label": "EXTENDED",
+            "max_abs_return_5d_percent": 2.1557531308066036,
+            "max_drawdown_20d_percent": 4.721378607135132,
+            "reason": null,
+            "residual_volatility_percent": 1.4988224303352176,
+            "status": "AVAILABLE"
+          },
+          "status": "AVAILABLE"
+        },
+        "reasoning": {
+          "abstain_reason": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "active_provider_set": [
+            "xai",
+            "gemini",
+            "qwen"
+          ],
+          "aggregate_authority_status": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "causal_evidence_sufficiency": "UNAVAILABLE",
+          "continuation_thesis": "ABSTAIN",
+          "failed_or_unavailable_provider_count": 1,
+          "main_risk": null,
+          "main_support": null,
+          "priced_in_risk": "UNKNOWN",
+          "provider_distributions": {
+            "causal_sufficiency_distribution": {
+              "absent_count": 1,
+              "partial_count": 1,
+              "sufficient_count": 0,
+              "unavailable_count": 0
+            },
+            "continuation_distribution": {
+              "abstain_count": 0,
+              "mixed_count": 0,
+              "supported_count": 2,
+              "weak_count": 0
+            },
+            "priced_in_distribution": {
+              "high_count": 0,
+              "low_count": 1,
+              "medium_count": 1,
+              "unknown_count": 0
+            },
+            "transmission_distribution": {
+              "high_count": 0,
+              "low_count": 1,
+              "medium_count": 0,
+              "not_applicable_count": 1,
+              "unknown_count": 0
+            }
+          },
+          "provider_status_counts": {
+            "PROVIDER_AUTHORIZATION_FAILED": 1,
+            "SUCCESS": 2
+          },
+          "status": "INSUFFICIENT_REVIEWER_AUTHORITY",
+          "successful_provider_count": 2,
+          "transmission_confidence": "UNKNOWN"
+        },
+        "recommendation_authority": "NONE",
+        "record_identity": "parallel-revision:6e5b2aaa8ec98770b0b49401ff740444864a381e4e4fde97ea6bad807dadfa8c",
+        "symbol": "HEI.DE"
+      },
+      "observation_id": "obs-bd72f236f28c309246ca1b6f",
+      "observed_at": "2026-12-07T08:20:51.192990+01:00",
+      "presentation_group": "WAIT_FOR_PRICE",
+      "price": {
+        "breakout": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 190.05
+        },
+        "currency": "EUR",
+        "current": {
+          "reason": null,
+          "status": "AVAILABLE",
+          "value": 189.55
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 185.55
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 184.6
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 184.38
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "KNOWN",
+          "value": 191.62
+        }
+      },
+      "rank": 6,
+      "risk": "中",
+      "run_identity": 214,
+      "score": 48.1,
+      "sector_negative_risk": {
+        "evidence": [],
+        "reason_code": null,
+        "status": "INACTIVE"
+      },
+      "sector_regime": {
+        "availability": "AVAILABLE",
+        "five_session_breadth": 1.0,
+        "five_session_relative_percent": 2.5703,
+        "five_session_return_percent": 4.4406,
+        "independent_company_catalyst": false,
+        "latest_breadth": 0.75,
+        "latest_relative_percent": 1.5826,
+        "latest_return_percent": 1.987,
+        "member_count": 4,
+        "prior_relative_percent": 0.9877,
+        "ranking_adjustment": 4.0,
+        "schema_version": "production-sector-regime-v2",
+        "sector": "Basic Materials",
+        "sector_quota": 3,
+        "state": "STRONG_CONTINUATION"
+      },
+      "source_digest": "sha256:2a07eb0c7e3dc84e664bf5aa28a5b882a2d418c53a4e6bd024589e8a8554b738",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "HEI.DE",
+      "symbol_id": "id-64653a4845492e4445"
     }
   ],
   "outcomes": {
@@ -13901,6 +14747,22 @@
       "status": "AVAILABLE",
       "timestamp": "2026-11-27T08:21:05.508405+01:00",
       "value": 185.9
+    },
+    {
+      "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+      "currency": "EUR",
+      "date": "2026-12-07",
+      "horizon": "D0",
+      "observation_id": "obs-bd72f236f28c309246ca1b6f",
+      "provenance": {
+        "run_identity": 214,
+        "source_digest": "sha256:2a07eb0c7e3dc84e664bf5aa28a5b882a2d418c53a4e6bd024589e8a8554b738"
+      },
+      "session": null,
+      "source": "execution-current-price-authority-v1",
+      "status": "AVAILABLE",
+      "timestamp": "2026-12-07T08:20:51.192990+01:00",
+      "value": 189.55
     }
   ],
   "schema_version": "short-invest-dashboard-symbol/6",
@@ -14082,6 +14944,22 @@
         "status": "AVAILABLE",
         "timestamp": "2026-11-27T08:21:05.508405+01:00",
         "value": 185.9
+      },
+      {
+        "authority_class": "RECOMMENDATION_TIME_CANONICAL_PRICE",
+        "currency": "EUR",
+        "date": "2026-12-07",
+        "horizon": "D0",
+        "observation_id": "obs-bd72f236f28c309246ca1b6f",
+        "provenance": {
+          "run_identity": 214,
+          "source_digest": "sha256:2a07eb0c7e3dc84e664bf5aa28a5b882a2d418c53a4e6bd024589e8a8554b738"
+        },
+        "session": null,
+        "source": "execution-current-price-authority-v1",
+        "status": "AVAILABLE",
+        "timestamp": "2026-12-07T08:20:51.192990+01:00",
+        "value": 189.55
       }
     ],
     "status": "AVAILABLE"
