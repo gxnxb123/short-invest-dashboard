@@ -277,6 +277,40 @@
         "run_identity": 216,
         "source_digest": "sha256:09938076e00ac762149e8e68ce53834ed1d5bf2e08345f67c3e072dd7a5c0df5"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-10",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-9ece208cd4bc1b748ae7b0f5",
+      "provenance": {
+        "run_identity": 220,
+        "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533"
+      }
     }
   ],
   "events": [
@@ -300,20 +334,53 @@
   ],
   "first_actionable_observation": "2026-10-13",
   "first_retained_observation": "2026-09-03",
-  "generated_at": "2026-12-08T08:50:12.003556-05:00",
+  "generated_at": "2026-12-10T08:50:35.778113-05:00",
+  "history_market_context": {
+    "additional_sessions": [
+      {
+        "close": 651.1699829101562,
+        "high": 662.75,
+        "low": 639.75,
+        "open": 661.9500122070312,
+        "provenance": [
+          {
+            "class": "OUTCOME_RECORD_RETAINED",
+            "outcome_id": "outcome-subject:f3d8b716a05eaaa5d1900ab8d27c524f580e161f9bc91f7c6bb04bff0337b8c4:r1:9c45b07e7604ad0bf621",
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-09",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:59f48f580f4f5682e9b0180788f5cb605d6b1e7ced9e12ee4c9505a61f08e0ec",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE_BATCH",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "revision_identity": "001-MATURE_D1-9c45b07e7604ad0bf621"
+          }
+        ],
+        "session_date": "2026-12-09"
+      }
+    ],
+    "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
+    "investment_semantic_input": false
+  },
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "Meta Platforms, Inc."
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "us",
     "symbol": "META",
     "symbol_id": "id-75733a4d455441"
   },
   "latest_actionable_observation": "2026-10-14",
-  "latest_canonical_state": "OVEREXTENDED",
-  "latest_retained_observation": "2026-12-08",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-10",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -5239,7 +5306,7 @@
       ]
     }
   ],
-  "observation_count": 8,
+  "observation_count": 9,
   "observations": [
     {
       "availability": {
@@ -6893,6 +6960,95 @@
         "status": "INACTIVE"
       },
       "source_digest": "sha256:09938076e00ac762149e8e68ce53834ed1d5bf2e08345f67c3e072dd7a5c0df5",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "META",
+      "symbol_id": "id-75733a4d455441"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "gemini",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 650.6,
+            "price": 655.98,
+            "quote_timestamp": "2026-12-10T13:51:58+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-10",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "us",
+      "multi_llm": null,
+      "observation_id": "obs-9ece208cd4bc1b748ae7b0f5",
+      "observed_at": "2026-12-10T08:50:35.778113-05:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 220,
+      "score": null,
+      "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "META",
       "symbol_id": "id-75733a4d455441"

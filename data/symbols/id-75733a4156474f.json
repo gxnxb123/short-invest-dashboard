@@ -107,12 +107,46 @@
         "run_identity": 218,
         "source_digest": "sha256:8dc707d686f298760f3d454b97bae8e24c7b078a8776c2f224ea821f8cb46cab"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-10",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-22179a3bf4d804dc13a69c90",
+      "provenance": {
+        "run_identity": 220,
+        "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533"
+      }
     }
   ],
   "events": [],
   "first_actionable_observation": null,
   "first_retained_observation": "2026-10-29",
-  "generated_at": "2026-12-09T08:51:46.329327-05:00",
+  "generated_at": "2026-12-10T08:50:35.778113-05:00",
   "history_market_context": {
     "additional_sessions": [
       {
@@ -123,7 +157,7 @@
         "provenance": [
           {
             "class": "OUTCOME_RECORD_RETAINED",
-            "outcome_id": "outcome-subject:460e9f6289ca216fd572e5ce3ff8d9a20a1a6f9de12ff1eb6ea14aafb2e1d4ac:r1:cc5b0bcfb6c6be6210dc",
+            "outcome_id": "outcome-subject:6edaeab6f418535ad7395c855643dec03aa63089e71c10c6cafaeedc1f74badf:r2:b915e39a0e93c634b9f5",
             "price_authority": {
               "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
               "effective_as_of": "2026-12-08",
@@ -137,10 +171,37 @@
               "schema_version": "short-invest-provider-observation-reference/1",
               "success": true
             },
-            "revision_identity": "001-MATURE_D1-cc5b0bcfb6c6be6210dc"
+            "revision_identity": "002-MATURE_D2-b915e39a0e93c634b9f5"
           }
         ],
         "session_date": "2026-12-08"
+      },
+      {
+        "close": 316.3699951171875,
+        "high": 318.04998779296875,
+        "low": 306.69000244140625,
+        "open": 311.55999755859375,
+        "provenance": [
+          {
+            "class": "OUTCOME_RECORD_RETAINED",
+            "outcome_id": "outcome-subject:6edaeab6f418535ad7395c855643dec03aa63089e71c10c6cafaeedc1f74badf:r2:b915e39a0e93c634b9f5",
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-09",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:7eb12c8fc2c1b32220a5bfed45f14f6138f65aedc9a740d80488682b8f01298a",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE_BATCH",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "revision_identity": "002-MATURE_D2-b915e39a0e93c634b9f5"
+          }
+        ],
+        "session_date": "2026-12-09"
       }
     ],
     "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
@@ -158,7 +219,7 @@
   },
   "latest_actionable_observation": null,
   "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
-  "latest_retained_observation": "2026-12-09",
+  "latest_retained_observation": "2026-12-10",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -6990,7 +7051,7 @@
     "status": "AVAILABLE"
   },
   "multi_llm_reviews": [],
-  "observation_count": 3,
+  "observation_count": 4,
   "observations": [
     {
       "availability": {
@@ -7386,6 +7447,105 @@
       "run_identity": 218,
       "score": null,
       "source_digest": "sha256:8dc707d686f298760f3d454b97bae8e24c7b078a8776c2f224ea821f8cb46cab",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "AVGO",
+      "symbol_id": "id-75733a4156474f"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "qwen",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 310.22,
+            "price": 320.9462,
+            "quote_timestamp": "2026-12-10T13:55:03+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        },
+        {
+          "provider": "meta",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 310.22,
+            "price": 321.0,
+            "quote_timestamp": "2026-12-10T13:53:18+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-10",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "us",
+      "multi_llm": null,
+      "observation_id": "obs-22179a3bf4d804dc13a69c90",
+      "observed_at": "2026-12-10T08:50:35.778113-05:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 220,
+      "score": null,
+      "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "AVGO",
       "symbol_id": "id-75733a4156474f"
