@@ -277,25 +277,59 @@
         "run_identity": 220,
         "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-11",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-f8c25d052f3ea288cc60173e",
+      "provenance": {
+        "run_identity": 222,
+        "source_digest": "sha256:244ce7e5010b0c2a40b726508156dc521b6d8b4b21a4e9fadde6ae48f1b0bc0b"
+      }
     }
   ],
   "events": [],
   "first_actionable_observation": "2026-10-21",
   "first_retained_observation": "2026-09-28",
-  "generated_at": "2026-12-10T08:50:35.778113-05:00",
+  "generated_at": "2026-12-11T08:50:18.549931-05:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "Norwegian Cruise Line Holdings "
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "us",
     "symbol": "NCLH",
     "symbol_id": "id-75733a4e434c48"
   },
   "latest_actionable_observation": "2026-10-21",
-  "latest_canonical_state": "BACKGROUND_MONITORING",
-  "latest_retained_observation": "2026-12-10",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-11",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -5217,7 +5251,7 @@
       ]
     }
   ],
-  "observation_count": 8,
+  "observation_count": 9,
   "observations": [
     {
       "availability": {
@@ -6904,6 +6938,95 @@
         "state": "MARKET_WEAK"
       },
       "source_digest": "sha256:153655bf7c5fa832948a2054a52e6b6aa1cf1627e37649aeef1fcedb90155533",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "NCLH",
+      "symbol_id": "id-75733a4e434c48"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "deepseek",
+          "rank": 3,
+          "reference_price": {
+            "previous_regular_close": 18.15,
+            "price": 19.47,
+            "quote_timestamp": "2026-12-11T13:54:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-11",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "us",
+      "multi_llm": null,
+      "observation_id": "obs-f8c25d052f3ea288cc60173e",
+      "observed_at": "2026-12-11T08:50:18.549931-05:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 222,
+      "score": null,
+      "source_digest": "sha256:244ce7e5010b0c2a40b726508156dc521b6d8b4b21a4e9fadde6ae48f1b0bc0b",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "NCLH",
       "symbol_id": "id-75733a4e434c48"
