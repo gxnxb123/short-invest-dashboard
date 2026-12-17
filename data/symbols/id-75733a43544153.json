@@ -39,6 +39,40 @@
         "run_identity": 121,
         "source_digest": "sha256:d3efde3a08fed540f469e5db3201c8bfbbc48530c0dbaafccf5afc505e49db6c"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-17",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-eada3e3ca25ac28fde2a127d",
+      "provenance": {
+        "run_identity": 228,
+        "source_digest": "sha256:6ec2d884cb67ac19a33ea221279e5e5e27789951a99fa290dcd6afb3e602b740"
+      }
     }
   ],
   "events": [
@@ -62,20 +96,20 @@
   ],
   "first_actionable_observation": "2026-09-25",
   "first_retained_observation": "2026-09-25",
-  "generated_at": "2026-09-25T08:46:58.183047-04:00",
+  "generated_at": "2026-12-17T08:52:32.525308-05:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "Cintas Corporation"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "us",
     "symbol": "CTAS",
     "symbol_id": "id-75733a43544153"
   },
   "latest_actionable_observation": "2026-09-25",
-  "latest_canonical_state": "EXECUTION_CONFIRMATION_REQUIRED",
-  "latest_retained_observation": "2026-09-25",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-17",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "NOT_RETAINED",
@@ -948,7 +982,7 @@
       ]
     }
   ],
-  "observation_count": 1,
+  "observation_count": 2,
   "observations": [
     {
       "availability": {
@@ -1149,6 +1183,95 @@
       "run_identity": 121,
       "score": 69.0,
       "source_digest": "sha256:d3efde3a08fed540f469e5db3201c8bfbbc48530c0dbaafccf5afc505e49db6c",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "CTAS",
+      "symbol_id": "id-75733a43544153"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "deepseek",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 220.56,
+            "price": 217.0,
+            "quote_timestamp": "2026-12-17T13:37:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-17",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "us",
+      "multi_llm": null,
+      "observation_id": "obs-eada3e3ca25ac28fde2a127d",
+      "observed_at": "2026-12-17T08:52:32.525308-05:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 228,
+      "score": null,
+      "source_digest": "sha256:6ec2d884cb67ac19a33ea221279e5e5e27789951a99fa290dcd6afb3e602b740",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "CTAS",
       "symbol_id": "id-75733a43544153"
