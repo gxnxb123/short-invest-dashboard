@@ -45,6 +45,66 @@
   "first_actionable_observation": null,
   "first_retained_observation": "2026-12-14",
   "generated_at": "2026-12-14T08:50:08.546444-05:00",
+  "history_market_context": {
+    "additional_sessions": [
+      {
+        "close": 31.239999771118164,
+        "high": 33.459999084472656,
+        "low": 30.170000076293945,
+        "open": 33.029998779296875,
+        "provenance": [
+          {
+            "class": "OUTCOME_RECORD_RETAINED",
+            "outcome_id": "outcome-subject:0d3da0a9f990c6e628d84afa2c1af3cef85ae4cb820ac1a23c9b48cabe96bdd1:r2:8222ddb2116cd21f872d",
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-15",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:ce4b717c3c9dc1ace1e053cc1a4ad5270cde066aaf07feea975e146b99f05e66",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE_BATCH",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "revision_identity": "002-MATURE_D2-8222ddb2116cd21f872d"
+          }
+        ],
+        "session_date": "2026-12-15"
+      },
+      {
+        "close": 29.649999618530273,
+        "high": 31.649999618530273,
+        "low": 28.959999084472656,
+        "open": 31.600000381469727,
+        "provenance": [
+          {
+            "class": "OUTCOME_RECORD_RETAINED",
+            "outcome_id": "outcome-subject:0d3da0a9f990c6e628d84afa2c1af3cef85ae4cb820ac1a23c9b48cabe96bdd1:r2:8222ddb2116cd21f872d",
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-16",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:84c6ca05f02b1bfb216901671460712f576196a09fb1f6c916ac123d8d33b424",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE_BATCH",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "revision_identity": "002-MATURE_D2-8222ddb2116cd21f872d"
+          }
+        ],
+        "session_date": "2026-12-16"
+      }
+    ],
+    "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
+    "investment_semantic_input": false
+  },
   "identity": {
     "company": {
       "reason": null,
@@ -1032,55 +1092,99 @@
         },
         "horizons": [
           {
-            "benchmark": null,
+            "benchmark": {
+              "close": 6893.4599609375,
+              "high": 7025.14013671875,
+              "low": 6893.31982421875,
+              "open": 7019.080078125,
+              "return_percent": -2.4441806926102316
+            },
             "benchmark_relative_return_percent": null,
-            "close": null,
-            "high": null,
+            "close": 31.239999771118164,
+            "high": 33.459999084472656,
             "horizon": "D+1",
-            "low": null,
-            "open": null,
+            "low": 30.170000076293945,
+            "open": 33.029998779296875,
             "price_authority": {
               "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
               "effective_as_of": "2026-12-15",
-              "missing_reason": "PRICE_DATA_NOT_RETAINED",
-              "normalized_data_digest": null,
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:ce4b717c3c9dc1ace1e053cc1a4ad5270cde066aaf07feea975e146b99f05e66",
               "observed_at": null,
               "operation": "historical_daily_ohlc",
               "provider": "YAHOO_FINANCE",
               "raw_response_digest": null,
               "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
               "schema_version": "short-invest-provider-observation-reference/1",
-              "success": false
+              "success": true
             },
             "return_percent": null,
             "session_date": "2026-12-15",
-            "status": "UNAVAILABLE"
+            "status": "AVAILABLE"
+          },
+          {
+            "benchmark": {
+              "close": 6974.080078125,
+              "high": 6993.77001953125,
+              "low": 6885.91015625,
+              "open": 6929.509765625,
+              "return_percent": -1.3032497770102291
+            },
+            "benchmark_relative_return_percent": null,
+            "close": 29.649999618530273,
+            "high": 31.649999618530273,
+            "horizon": "D+2",
+            "low": 28.959999084472656,
+            "open": 31.600000381469727,
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-16",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:84c6ca05f02b1bfb216901671460712f576196a09fb1f6c916ac123d8d33b424",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "return_percent": null,
+            "session_date": "2026-12-16",
+            "status": "AVAILABLE"
           }
         ],
-        "matured_through_session": "2026-12-15",
-        "maturity_state": "MATURE_D1",
+        "matured_through_session": "2026-12-16",
+        "maturity_state": "MATURE_D2",
         "observation_id": "obs-ce0a3f9a23f33b7d096c20bf",
-        "outcome_id": "signal:7c4e26b95b632008239c3556056619e30cddcd40000225e5355d7a95f7f151b6:r1:42110a53f68a9e958437",
+        "outcome_id": "signal:7c4e26b95b632008239c3556056619e30cddcd40000225e5355d7a95f7f151b6:r2:0f8573601f90e5cf7a73",
         "provenance": {
-          "record_digest": "sha256:bb935577f19adaf264d003b7b52d35bae5151ebe577ae55a88e976392b83e380",
-          "retention_digest": "sha256:39066b82c803167da7f3cd8b5744a36b0ea07cf74e8747596467ca62aa513701",
+          "record_digest": "sha256:d1ef4a4008219ba8123cbd8d35dc35fd5687f2012b8388f79ad4e35660a75dbf",
+          "retention_digest": "sha256:55387153adc61899841181f345b8ee287a0bda9969ea838bedb829dac6bd7a67",
           "source_schema_version": "short-invest-outcome-record/3"
         },
         "reference_authority": {
           "reason": "CANONICAL_CURRENT_PRICE_AUTHORITY_NOT_RETAINED",
           "status": "UNAVAILABLE"
         },
-        "revision": 1,
+        "revision": 2,
         "revisions": [
           {
             "available_horizons": 1,
             "maturity_state": "MATURE_D1",
             "revision": 1,
             "revision_identity": "001-MATURE_D1-42110a53f68a9e958437",
+            "selected": false
+          },
+          {
+            "available_horizons": 3,
+            "maturity_state": "MATURE_D2",
+            "revision": 2,
+            "revision_identity": "002-MATURE_D2-0f8573601f90e5cf7a73",
             "selected": true
           }
         ],
-        "selected_revision_identity": "001-MATURE_D1-42110a53f68a9e958437",
+        "selected_revision_identity": "002-MATURE_D2-0f8573601f90e5cf7a73",
         "signal_id": "signal:7c4e26b95b632008239c3556056619e30cddcd40000225e5355d7a95f7f151b6",
         "terminal_outcomes": {
           "D+1": null,
