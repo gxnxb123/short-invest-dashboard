@@ -1025,6 +1025,40 @@
         "run_identity": 217,
         "source_digest": "sha256:33881b59064ad3251fe22333f9343d89d44ec1365351ab34296a906eea0ae704"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-18",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-2a49a8207f9bc438ac083b63",
+      "provenance": {
+        "run_identity": 229,
+        "source_digest": "sha256:3f9a9cbed617b341d2bf25756f892fc1ad502e36f7ac56eba6b30d539419fb59"
+      }
     }
   ],
   "events": [
@@ -1048,20 +1082,20 @@
   ],
   "first_actionable_observation": "2026-10-27",
   "first_retained_observation": "2026-08-26",
-  "generated_at": "2026-12-09T08:20:55.972855+01:00",
+  "generated_at": "2026-12-18T08:21:39.228375+01:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "RHEINMETALL AG                I"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "de",
     "symbol": "RHM.DE",
     "symbol_id": "id-64653a52484d2e4445"
   },
   "latest_actionable_observation": "2026-10-29",
-  "latest_canonical_state": "BACKGROUND_MONITORING",
-  "latest_retained_observation": "2026-12-09",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-18",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "AVAILABLE",
@@ -9818,7 +9852,7 @@
       ]
     }
   ],
-  "observation_count": 30,
+  "observation_count": 31,
   "observations": [
     {
       "availability": {
@@ -14319,6 +14353,95 @@
         "state": "NEUTRAL"
       },
       "source_digest": "sha256:33881b59064ad3251fe22333f9343d89d44ec1365351ab34296a906eea0ae704",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "RHM.DE",
+      "symbol_id": "id-64653a52484d2e4445"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "deepseek",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 834.3,
+            "price": 787.2999877929688,
+            "quote_timestamp": "2026-12-17T16:30:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-18",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "de",
+      "multi_llm": null,
+      "observation_id": "obs-2a49a8207f9bc438ac083b63",
+      "observed_at": "2026-12-18T08:21:39.228375+01:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 229,
+      "score": null,
+      "source_digest": "sha256:3f9a9cbed617b341d2bf25756f892fc1ad502e36f7ac56eba6b30d539419fb59",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "RHM.DE",
       "symbol_id": "id-64653a52484d2e4445"
