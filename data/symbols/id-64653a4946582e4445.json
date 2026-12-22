@@ -855,6 +855,40 @@
         "run_identity": 231,
         "source_digest": "sha256:316c2e947dea14b76fcfa26ac669f52150838c7ac306a29912a9381cf35a0674"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-22",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-0145f463fce9333a3b72598a",
+      "provenance": {
+        "run_identity": 233,
+        "source_digest": "sha256:8f39044def169fc2e5f9d30bd8edb3926b3dfaa9c454a8c544d8ab44e6783537"
+      }
     }
   ],
   "events": [
@@ -878,20 +912,20 @@
   ],
   "first_actionable_observation": "2026-12-04",
   "first_retained_observation": "2026-09-09",
-  "generated_at": "2026-12-21T08:22:09.843005+01:00",
+  "generated_at": "2026-12-22T08:21:16.270299+01:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "INFINEON TECHNOLOGIES AG      N"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "de",
     "symbol": "IFX.DE",
     "symbol_id": "id-64653a4946582e4445"
   },
   "latest_actionable_observation": "2026-12-21",
-  "latest_canonical_state": "OPEN_CONFIRMATION_LONG",
-  "latest_retained_observation": "2026-12-21",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-22",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "AVAILABLE",
@@ -1182,6 +1216,53 @@
         "thesis_id": "TH-df4e4faabbd8710d2736",
         "thesis_start_date": "2026-12-04",
         "thesis_state": "CONTINUE"
+      },
+      {
+        "current_mfe_capture_ratio": -1.9038477056817031,
+        "current_price": 50.0099983215332,
+        "current_return": -1.9411797616995963,
+        "eligibility_provenance": "ELIGIBLE",
+        "engine_cohort": "swing-v1",
+        "entry_price": 51.0,
+        "evaluation_effective_at": "2026-12-22T04:06:28.808595+00:00",
+        "evaluation_mode": "PROSPECTIVE",
+        "evaluation_session": "2026-12-21",
+        "evaluation_timestamp": "2026-12-22T04:06:28.808595+00:00",
+        "feature_digest": "50dabdd4bccb2ce271f964b3ac2317511b0aad43aa82f503f7d1f8f13c9ce079",
+        "first_recommendation_id": 2501,
+        "giveback_from_peak": 2.903847705681693,
+        "invalidation_state": false,
+        "latest_event_id": null,
+        "latest_event_polarity": null,
+        "latest_recommendation_date": "2026-12-21",
+        "latest_recommendation_id": 2501,
+        "lifecycle_state": "NEW",
+        "linked_review_recommendation_id": null,
+        "market": "de",
+        "original_catalyst": null,
+        "original_event_anchor_id": null,
+        "peak_price": 51.52000045776367,
+        "peak_to_current_pp": -2.96078850241267,
+        "price_overlay": "NONE",
+        "prospective_created_at": "2026-12-21T07:22:09.843005+00:00",
+        "prospective_recommendation_id": 2501,
+        "provenance_status": "VERIFIED_PROSPECTIVE",
+        "reason_codes": [
+          "NEW_RECOMMENDATION",
+          "PRICE_PATH_AVAILABLE"
+        ],
+        "recommendation_count": 1,
+        "retention_authority": "Lifecycle Shadow",
+        "retention_digest": "sha256:a99311cbaa68ed248755889ea9b78deddba44c574a6f92e44e1987e2686eeb77",
+        "rule_version": "lifecycle-shadow-v2",
+        "running_mae": -2.112743901271441,
+        "running_mfe": 1.0196087407130738,
+        "schema_version": "short-invest-retained-lifecycle/1",
+        "source_snapshot_digest": "sha256:005a852fc8e7c8faa83bef8b35f94f80e61d5e40e50b0320eeea27977767d788",
+        "symbol": "IFX.DE",
+        "thesis_id": "TH-085dac5d7fbc1ab0bba2",
+        "thesis_start_date": "2026-12-21",
+        "thesis_state": "NEW"
       }
     ],
     "status": "AVAILABLE"
@@ -9074,7 +9155,7 @@
       ]
     }
   ],
-  "observation_count": 25,
+  "observation_count": 26,
   "observations": [
     {
       "availability": {
@@ -13710,6 +13791,95 @@
         "state": "STRONG_CONTINUATION"
       },
       "source_digest": "sha256:316c2e947dea14b76fcfa26ac669f52150838c7ac306a29912a9381cf35a0674",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "IFX.DE",
+      "symbol_id": "id-64653a4946582e4445"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "gemini",
+          "rank": 1,
+          "reference_price": {
+            "previous_regular_close": 50.0,
+            "price": 49.79499816894531,
+            "quote_timestamp": "2026-12-21T16:30:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-22",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "de",
+      "multi_llm": null,
+      "observation_id": "obs-0145f463fce9333a3b72598a",
+      "observed_at": "2026-12-22T08:21:16.270299+01:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 233,
+      "score": null,
+      "source_digest": "sha256:8f39044def169fc2e5f9d30bd8edb3926b3dfaa9c454a8c544d8ab44e6783537",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "IFX.DE",
       "symbol_id": "id-64653a4946582e4445"
