@@ -505,6 +505,39 @@
   "first_actionable_observation": "2026-11-03",
   "first_retained_observation": "2026-10-14",
   "generated_at": "2026-12-21T08:22:09.843005+01:00",
+  "history_market_context": {
+    "additional_sessions": [
+      {
+        "close": 207.4499969482422,
+        "high": 210.10000610351562,
+        "low": 205.4499969482422,
+        "open": 208.75,
+        "provenance": [
+          {
+            "class": "OUTCOME_RECORD_RETAINED",
+            "outcome_id": "signal:3e2c360fbbbf2facc306229845d7b306028364a4f350f0ad370f3bda775f227e:r2:e5d6bf4521f41e1bf084",
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-22",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:46e21de67590d7f7137d10e9b056fa040d8947162e333c60dad052c40244faf9",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "revision_identity": "002-MATURE_D2-e5d6bf4521f41e1bf084"
+          }
+        ],
+        "session_date": "2026-12-22"
+      }
+    ],
+    "authority": "EX_POST_VISUALIZATION_CONTEXT_ONLY",
+    "investment_semantic_input": false
+  },
   "identity": {
     "company": {
       "reason": null,
@@ -1564,6 +1597,55 @@
         "running_mfe": 4.34566661771123,
         "schema_version": "short-invest-retained-lifecycle/1",
         "source_snapshot_digest": "sha256:bba1c945b4b7891999f0ad1650a7f9d5f24e992cfb719dc35314494d277ee6f8",
+        "symbol": "AIR.DE",
+        "thesis_id": "TH-5928dd53162c60b71e48",
+        "thesis_start_date": "2026-12-21",
+        "thesis_state": "CONTINUE"
+      },
+      {
+        "current_mfe_capture_ratio": 0.8793972546439629,
+        "current_price": 210.10000610351562,
+        "current_return": 4.34566661771123,
+        "eligibility_provenance": "ELIGIBLE",
+        "engine_cohort": "swing-v1",
+        "entry_price": 201.35000610351562,
+        "evaluation_effective_at": "2026-12-24T03:40:03.058898+00:00",
+        "evaluation_mode": "BOOTSTRAP_RECONSTRUCTED",
+        "evaluation_session": "2026-12-23",
+        "evaluation_timestamp": "2026-12-24T03:40:03.058898+00:00",
+        "feature_digest": "116832c1a2231c7a73410da347ced9fdd43a77abfd858a2887d02602140fd253",
+        "first_recommendation_id": 2498,
+        "giveback_from_peak": 0.12060274535603596,
+        "invalidation_state": false,
+        "latest_event_id": null,
+        "latest_event_polarity": null,
+        "latest_recommendation_date": "2026-12-21",
+        "latest_recommendation_id": 2498,
+        "lifecycle_state": "CONTINUE",
+        "linked_review_recommendation_id": null,
+        "market": "de",
+        "original_catalyst": null,
+        "original_event_anchor_id": null,
+        "peak_price": 211.3000030517578,
+        "peak_to_current_pp": -0.5959756204950262,
+        "price_overlay": "NONE",
+        "prospective_created_at": null,
+        "prospective_recommendation_id": null,
+        "provenance_status": "BOOTSTRAP_RECONSTRUCTED",
+        "reason_codes": [
+          "WITHIN_D5_WINDOW",
+          "THESIS_INTACT",
+          "NO_ADVERSE_UPDATE",
+          "PRICE_PATH_AVAILABLE"
+        ],
+        "recommendation_count": 1,
+        "retention_authority": "Lifecycle Shadow",
+        "retention_digest": "sha256:b4b930b284150791b1848fd953fcb6ecdea72d8affc154739a53688cdcad9734",
+        "rule_version": "lifecycle-shadow-v2",
+        "running_mae": -0.12416190336317356,
+        "running_mfe": 4.941642238206256,
+        "schema_version": "short-invest-retained-lifecycle/1",
+        "source_snapshot_digest": "sha256:f7d300e7a3d8a149cf85fb93e17ab4b61004396a42b51ff7896ba9bcd8156499",
         "symbol": "AIR.DE",
         "thesis_id": "TH-5928dd53162c60b71e48",
         "thesis_start_date": "2026-12-21",
@@ -14179,16 +14261,53 @@
         },
         "horizons": [
           {
-            "benchmark": null,
+            "benchmark": {
+              "close": 25939.9296875,
+              "high": 26069.0,
+              "low": 25842.73046875,
+              "open": 25971.279296875,
+              "return_percent": 1.8655057950137888
+            },
+            "benchmark_relative_return_percent": null,
+            "close": 207.4499969482422,
+            "high": 210.10000610351562,
+            "horizon": "D+1",
+            "low": 205.4499969482422,
+            "open": 208.75,
+            "price_authority": {
+              "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
+              "effective_as_of": "2026-12-22",
+              "missing_reason": null,
+              "normalized_data_digest": "sha256:46e21de67590d7f7137d10e9b056fa040d8947162e333c60dad052c40244faf9",
+              "observed_at": null,
+              "operation": "historical_daily_ohlc",
+              "provider": "YAHOO_FINANCE",
+              "raw_response_digest": null,
+              "raw_response_state": "RAW_PROVIDER_RESPONSE_NOT_RETAINED",
+              "schema_version": "short-invest-provider-observation-reference/1",
+              "success": true
+            },
+            "return_percent": null,
+            "session_date": "2026-12-22",
+            "status": "AVAILABLE"
+          },
+          {
+            "benchmark": {
+              "close": 26305.619140625,
+              "high": 26419.689453125,
+              "low": 26116.009765625,
+              "open": 26165.75,
+              "return_percent": 3.301559845863089
+            },
             "benchmark_relative_return_percent": null,
             "close": null,
             "high": null,
-            "horizon": "D+1",
+            "horizon": "D+2",
             "low": null,
             "open": null,
             "price_authority": {
               "authority_type": "NORMALIZED_UNADJUSTED_DAILY_OHLC",
-              "effective_as_of": "2026-12-22",
+              "effective_as_of": "2026-12-23",
               "missing_reason": "PRICE_DATA_NOT_RETAINED",
               "normalized_data_digest": null,
               "observed_at": null,
@@ -14200,34 +14319,41 @@
               "success": false
             },
             "return_percent": null,
-            "session_date": "2026-12-22",
+            "session_date": "2026-12-23",
             "status": "UNAVAILABLE"
           }
         ],
-        "matured_through_session": "2026-12-22",
-        "maturity_state": "MATURE_D1",
+        "matured_through_session": "2026-12-23",
+        "maturity_state": "MATURE_D2",
         "observation_id": "obs-29e7dbfa51a86cca2462aa19",
-        "outcome_id": "signal:3e2c360fbbbf2facc306229845d7b306028364a4f350f0ad370f3bda775f227e:r1:8a5d9fb97c7d4b16773c",
+        "outcome_id": "signal:3e2c360fbbbf2facc306229845d7b306028364a4f350f0ad370f3bda775f227e:r2:e5d6bf4521f41e1bf084",
         "provenance": {
-          "record_digest": "sha256:bacc3d60cf65590fc1a201bd528b6d6d22c24b51c5713909d42ad622cc3ae300",
-          "retention_digest": "sha256:3642ca7d5b263ac9c09c49e59f5a0da3031d6ef3433af478b07ac59cbe8a7d0e",
+          "record_digest": "sha256:eab77444f3929b4dbf673a71c4d447d61532a145d8fa938c8baaf1f2d02f3a19",
+          "retention_digest": "sha256:7e9aa2dc9ca7c89703dd295ffd5daf3479e29bc7a5d30434c2384e7f2ba56f3c",
           "source_schema_version": "short-invest-outcome-record/3"
         },
         "reference_authority": {
           "reason": "CANONICAL_CURRENT_PRICE_AUTHORITY_NOT_RETAINED",
           "status": "UNAVAILABLE"
         },
-        "revision": 1,
+        "revision": 2,
         "revisions": [
           {
             "available_horizons": 1,
             "maturity_state": "MATURE_D1",
             "revision": 1,
             "revision_identity": "001-MATURE_D1-8a5d9fb97c7d4b16773c",
+            "selected": false
+          },
+          {
+            "available_horizons": 2,
+            "maturity_state": "MATURE_D2",
+            "revision": 2,
+            "revision_identity": "002-MATURE_D2-e5d6bf4521f41e1bf084",
             "selected": true
           }
         ],
-        "selected_revision_identity": "001-MATURE_D1-8a5d9fb97c7d4b16773c",
+        "selected_revision_identity": "002-MATURE_D2-e5d6bf4521f41e1bf084",
         "signal_id": "signal:3e2c360fbbbf2facc306229845d7b306028364a4f350f0ad370f3bda775f227e",
         "terminal_outcomes": {
           "D+1": null,
