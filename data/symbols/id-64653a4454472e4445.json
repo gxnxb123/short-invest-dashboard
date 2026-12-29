@@ -651,6 +651,40 @@
         "run_identity": 238,
         "source_digest": "sha256:7a639da2c036e0f714df895529f9f0290477dfb0986286d64304f68fe966a787"
       }
+    },
+    {
+      "breakout": {
+        "reason": null,
+        "status": "NOT_RETAINED",
+        "value": null
+      },
+      "current_recommendation": false,
+      "effective_date": "2026-12-29",
+      "ideal_high": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "ideal_low": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "invalidation": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "max_acceptable": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "observation_id": "obs-47ff60fc4ec16ccda57582a9",
+      "provenance": {
+        "run_identity": 240,
+        "source_digest": "sha256:563b7a8eb65c40b8a152ff5607b9f8d521b08d9c2e4cde91e0bdcad15a17e974"
+      }
     }
   ],
   "events": [
@@ -708,20 +742,20 @@
   ],
   "first_actionable_observation": "2026-12-02",
   "first_retained_observation": "2026-08-26",
-  "generated_at": "2026-12-28T08:21:06.773541+01:00",
+  "generated_at": "2026-12-29T08:21:14.985632+01:00",
   "identity": {
     "company": {
       "reason": null,
-      "status": "KNOWN",
-      "value": "Daimler Truck Holding AG      N"
+      "status": "UI_FIELD_NOT_AUTHORITATIVE",
+      "value": null
     },
     "market": "de",
     "symbol": "DTG.DE",
     "symbol_id": "id-64653a4454472e4445"
   },
   "latest_actionable_observation": "2026-12-28",
-  "latest_canonical_state": "OPEN_CONFIRMATION_LONG",
-  "latest_retained_observation": "2026-12-28",
+  "latest_canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+  "latest_retained_observation": "2026-12-29",
   "lifecycle": {
     "authority": "Retained structured Lifecycle authority; Markdown and SQLite not read",
     "availability": "AVAILABLE",
@@ -1353,6 +1387,53 @@
         "thesis_id": "TH-afa34c03971b259ed3b6",
         "thesis_start_date": "2026-12-10",
         "thesis_state": "EXPIRED"
+      },
+      {
+        "current_mfe_capture_ratio": -0.44444915397918217,
+        "current_price": 47.70000076293945,
+        "current_return": -0.4175381139213563,
+        "eligibility_provenance": "ELIGIBLE",
+        "engine_cohort": "swing-v1",
+        "entry_price": 47.900001525878906,
+        "evaluation_effective_at": "2026-12-29T04:51:42.149491+00:00",
+        "evaluation_mode": "PROSPECTIVE",
+        "evaluation_session": "2026-12-28",
+        "evaluation_timestamp": "2026-12-29T04:51:42.149491+00:00",
+        "feature_digest": "3148e98bf20ead955f11b8bf8c3c903ce4db6cc85c8801284cae8879d0fb8f0f",
+        "first_recommendation_id": 2570,
+        "giveback_from_peak": 1.4444491539791802,
+        "invalidation_state": false,
+        "latest_event_id": null,
+        "latest_event_polarity": null,
+        "latest_recommendation_date": "2026-12-28",
+        "latest_recommendation_id": 2570,
+        "lifecycle_state": "NEW",
+        "linked_review_recommendation_id": null,
+        "market": "de",
+        "original_catalyst": null,
+        "original_event_anchor_id": null,
+        "peak_price": 48.349998474121094,
+        "peak_to_current_pp": -1.3569889153979942,
+        "price_overlay": "NONE",
+        "prospective_created_at": "2026-12-28T07:21:06.773541+00:00",
+        "prospective_recommendation_id": 2570,
+        "provenance_status": "VERIFIED_PROSPECTIVE",
+        "reason_codes": [
+          "NEW_RECOMMENDATION",
+          "PRICE_PATH_AVAILABLE"
+        ],
+        "recommendation_count": 1,
+        "retention_authority": "Lifecycle Shadow",
+        "retention_digest": "sha256:fbeb21c350a1a02277b3e90b38b65089c81d174d50454cee1c785879190f54e7",
+        "rule_version": "lifecycle-shadow-v2",
+        "running_mae": -0.5636752592122596,
+        "running_mfe": 0.9394508014766378,
+        "schema_version": "short-invest-retained-lifecycle/1",
+        "source_snapshot_digest": "sha256:d1380cb655168c16ee25dffd5b92f0791f34a15239d05ab2c821d8a655cbacfa",
+        "symbol": "DTG.DE",
+        "thesis_id": "TH-98a31115e93dff6fefa9",
+        "thesis_start_date": "2026-12-28",
+        "thesis_state": "NEW"
       }
     ],
     "status": "AVAILABLE"
@@ -9526,7 +9607,7 @@
       ]
     }
   ],
-  "observation_count": 19,
+  "observation_count": 20,
   "observations": [
     {
       "availability": {
@@ -12976,6 +13057,95 @@
         "state": "NEUTRAL"
       },
       "source_digest": "sha256:7a639da2c036e0f714df895529f9f0290477dfb0986286d64304f68fe966a787",
+      "source_schema_version": "production-snapshot-v2",
+      "symbol": "DTG.DE",
+      "symbol_id": "id-64653a4454472e4445"
+    },
+    {
+      "autonomous_llm": [
+        {
+          "provider": "gemini",
+          "rank": 3,
+          "reference_price": {
+            "previous_regular_close": 48.04,
+            "price": 47.900001525878906,
+            "quote_timestamp": "2026-12-28T16:30:00+00:00",
+            "timing_classification": "VALID_BEFORE_CUTOFF"
+          }
+        }
+      ],
+      "availability": {
+        "canonical_price": "UNAVAILABLE",
+        "event": "NOT_RETAINED",
+        "multi_llm": "NOT_RETAINED",
+        "rank": "RESEARCH_ONLY",
+        "risk": "RESEARCH_ONLY",
+        "score": "RESEARCH_ONLY"
+      },
+      "canonical_state": "AUTONOMOUS_LLM_RESEARCH",
+      "company": {
+        "reason": null,
+        "status": "UI_FIELD_NOT_AUTHORITATIVE",
+        "value": null
+      },
+      "constraint_codes": [],
+      "date": "2026-12-29",
+      "decision_reason": "INDEPENDENT_MODEL_PICK",
+      "directional_basis": null,
+      "event": {
+        "binding_status": "REPRESENTATIVE_CATALYST_UNAVAILABLE",
+        "event_id": null,
+        "evidence_kind": null,
+        "family": null,
+        "headline": null,
+        "polarity": null,
+        "publication_time": null,
+        "representative_source": null,
+        "representative_source_role": null,
+        "semantic_source": null,
+        "semantic_status": null,
+        "timestamp_authority": "NOT_IDENTIFIABLE",
+        "underlying_event_time": null
+      },
+      "execution": {},
+      "market": "de",
+      "multi_llm": null,
+      "observation_id": "obs-47ff60fc4ec16ccda57582a9",
+      "observed_at": "2026-12-29T08:21:14.985632+01:00",
+      "presentation_group": "OTHER_NOT_IDENTIFIABLE",
+      "price": {
+        "currency": null,
+        "current": {
+          "reason": "NO_CANONICAL_EXECUTION_REFERENCE",
+          "status": "UNAVAILABLE",
+          "value": null
+        },
+        "ideal_high": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "ideal_low": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "invalidation": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        },
+        "max_acceptable": {
+          "reason": null,
+          "status": "UI_FIELD_NOT_AUTHORITATIVE",
+          "value": null
+        }
+      },
+      "rank": null,
+      "risk": null,
+      "run_identity": 240,
+      "score": null,
+      "source_digest": "sha256:563b7a8eb65c40b8a152ff5607b9f8d521b08d9c2e4cde91e0bdcad15a17e974",
       "source_schema_version": "production-snapshot-v2",
       "symbol": "DTG.DE",
       "symbol_id": "id-64653a4454472e4445"
